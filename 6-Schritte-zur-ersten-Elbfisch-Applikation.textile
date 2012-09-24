@@ -1,9 +1,9 @@
-1. Laden Sie die  Elbfisch binaries herunter. "org.jpac.jar":https://github.com/downloads/BerndSchuster/elbfisch/org.jpac.plc.jar, "org.jpac.plc.jar":https://github.com/downloads/BerndSchuster/elbfisch/org.jpac.plc.jar
+1. Laden Sie die  Elbfisch binaries herunter. "org.jpac.jar":https://github.com/downloads/mskgmbh/elbfisch/org.jpac.plc.jar, "org.jpac.plc.jar":https://github.com/downloads/mskgmbh/elbfisch/org.jpac.plc.jar
 2.  Legen Sie Ihr Projekt in Ihrer Java-Entwicklungsumgebung an.
     Dieses sollte neben den von der Entwicklungsumgebung angelegten Verzeichnissen folgende weiteren Verzeichnisse enthalten:
     ./cfg
     ./log
-    Elbfisch erwartet in ./cfg die Konfigurationsdatei  "log4j.properties":https://github.com/downloads/BerndSchuster/elbfisch/log4j.properties . Laden Sie diese herunter und kopieren Sie sie in das Verzeichnis ./cfg.
+    Elbfisch erwartet in ./cfg die Konfigurationsdatei  "log4j.properties":https://github.com/downloads/mskgmbh/elbfisch/log4j.properties . Laden Sie diese herunter und kopieren Sie sie in das Verzeichnis ./cfg.
 3. Nehmen Sie folgende Verzeichnisse und Jar's in den classpath ihres Projekts auf:
 
 * das innerhalb des Projektordners eingerichtete Verzeichnis ...../cfg
