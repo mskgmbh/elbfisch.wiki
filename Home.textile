@@ -2,6 +2,7 @@ Welcome to the elbfisch wiki!
 
 Contents:
 
+* ELbfisch - Eine Einführung
 * "6 Schritte zur ersten Elbfisch-Applikation":https://github.com/mskgmbh/elbfisch/wiki/6-Schritte-zur-ersten-Elbfisch-Applikation
 * "Roadmap":https://github.com/mskgmbh/elbfisch/wiki/Roadmap
 
