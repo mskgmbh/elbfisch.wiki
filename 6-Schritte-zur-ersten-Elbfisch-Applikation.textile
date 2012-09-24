@@ -18,7 +18,7 @@ und folgende Jar's:
 * commons-collections-3.2.1.jar (www.apache.org)
 * commons-logging-2.6.jar (www.apache.org)
 
-4. Legen Sie innerhalb des Projekts eine neue Java-Klasse an und leiten Sie diese von org.elbfisch.Module ab:
+4. Legen Sie innerhalb des Projekts eine neue Java-Klasse an und leiten Sie diese von org.jpac.Module ab:
 
 <pre><code>
 ```java
