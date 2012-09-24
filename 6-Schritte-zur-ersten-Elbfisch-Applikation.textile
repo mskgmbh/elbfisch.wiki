@@ -82,7 +82,7 @@ public class TestModule extends Module{
 ```
 </code></pre>
 
-# 5. Legen Sie eine Java-Klasse mit einer main()-Methode an, über das Modul gestartet werden kann:
+# 5. Legen Sie eine Java-Klasse mit einer main()-Methode an, über die das Modul gestartet werden kann:
 
 <pre><code>
 ```java
