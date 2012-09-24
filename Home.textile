@@ -1,0 +1,5 @@
+Welcome to the elbfisch wiki!
+
+Contents:
+
+"6 Schritte zur ersten Elbfisch-Applikation":https://github.com/mskgmbh/elbfisch/wiki/6-Schritte-zur-ersten-Elbfisch-Applikation
