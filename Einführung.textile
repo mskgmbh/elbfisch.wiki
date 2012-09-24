@@ -117,14 +117,14 @@ Zunächst wartet das Modul darauf, dass alle Eingangssignale gültig sind.
 Das Ereignis hierfür lautet „inputSignalsValid“.
 
 <pre><code>
-...java
+```java
 inputSignalsValid.await();
 </code></pre>
 
 Anschließend geht das Module in den Zustand „processing“ über, in dem es in einer Schleife einen analogen Eingangswert einliest und invertiert an eine Ausgangssignal wieder ausgibt 
 
 <pre><code>
-...java
+```java
 double value = getAnalogInput().get();
 getAnalogOutput().set( -value);
 </code></pre>
@@ -132,14 +132,14 @@ getAnalogOutput().set( -value);
 Anschließend wartet es auf die Veränderung des Eingangssignals von mindestens 0.1 einer gegebenen Einheit.
 
 <pre><code>
-...java
+```java
 getAnalogInput().changes(value, 0.1).await();
 </code></pre>
 
 Das Modul wird exakt an dieser Stelle wieder aktiviert, sobald das erwartete Ereignis eintritt.
 Diese oben beschriebene Tätigkeit führt dieses Modul unendlich lange innerhalb der inneren Schleife aus, bis z.B. das Eingangssignal ungültig wird. In diesem Fall wird eine SignalInvalidException geworfen. Unser Beispielmodul reagiert in der Weise, dass es sein eigenes Ausgangssignal auf den Zustand „ungültig“ setzt, um verbrauchenden Modulen mitzuteilen, dass die eigene Funktion zur Zeit gestört ist.
 <pre><code>
-...java
+```java
  catch(SignalInvalidException ex){
       //input signals have gone invalid
       //invalidate own output signals
@@ -156,7 +156,7 @@ Ein weiteres Beispiel für die effiziente Programmierung von Sonderbedingungen i
 Sobald eine solche Auftritt, werden alle Module automatisch durch das Elbfisch- Laufzeitsystem über eine EmergencyStopException informiert.
 
 <pre><code>
-...java
+```java
  catch(EmergencyStopException ex){
      Log.error("Error", ex);
      //invalidate own output signals
