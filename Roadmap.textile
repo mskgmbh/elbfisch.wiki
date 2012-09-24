@@ -1,0 +1,8 @@
+The next developing steps for our project are:
+
+* implementation of further plc drivers (package org.jpac.plc) for industrial busses like EtherCAT, ProfiNet, etc.
+* implementation of plugins for Netbeans and Eclipse to grafically design Elbfisch applications: hierarchical modules, signals, interconnections between modules, debugging of Elbfisch applications
+* implementation of a robust package of gui elements for rapid design of hmi applications
+* implementation of templates for quick starting of Elbfisch projects using Netbeans and Eclipse
+* implementation of general purpose modules, such like PID controllers, positioning controllers, modules for simple access of frequency converters etc.
+* we place your idea here !!!!
