@@ -1,0 +1,143 @@
+1. Laden Sie die  Elbfisch binaries herunter. "org.jpac.jar":https://github.com/downloads/BerndSchuster/elbfisch/org.jpac.plc.jar, "org.jpac.plc.jar":https://github.com/downloads/BerndSchuster/elbfisch/org.jpac.plc.jar
+2.  Legen Sie Ihr Projekt in Ihrer Java-Entwicklungsumgebung an.
+    Dieses sollte neben den von der Entwicklungsumgebung angelegten Verzeichnissen folgende weiteren Verzeichnisse enthalten:
+    ./cfg
+    ./log
+    Elbfisch erwartet in ./cfg die Konfigurationsdatei  "log4j.properties":https://github.com/downloads/BerndSchuster/elbfisch/log4j.properties . Laden Sie diese herunter und kopieren Sie sie in das Verzeichnis ./cfg.
+3. Nehmen Sie folgende Verzeichnisse und Jar's in den classpath ihres Projekts auf:
+
+* das innerhalb des Projektordners eingerichtete Verzeichnis ...../cfg
+
+und folgende Jar's:
+
+* org.jpac.jar
+* org.jpac.plc.jar
+* log4j-1.2.16.jar (www.apache.org)
+* commons-configuration-1.6.jar (www.apache.org)
+* commons-lang-2.6.jar (www.apache.org)
+* commons-collections-3.2.1.jar (www.apache.org)
+* commons-logging-2.6.jar (www.apache.org)
+
+4. Legen Sie innerhalb des Projekts eine neue Java-Klasse an und leiten Sie diese von org.elbfisch.Module ab:
+
+<pre><code>
+```java
+import org.jpac.InputInterlockException;
+import org.jpac.Module;
+import org.jpac.OutputInterlockException;
+import org.jpac.PeriodOfTime;
+import org.jpac.ProcessException;
+
+public class TestModule extends Module{
+  
+    public TestModule(String name){
+        super(null, name);
+    }
+  
+    @Override
+    public void start(){
+        super.start();
+    }
+
+    @Override
+    protected void work() throws ProcessException {
+        boolean done = false;
+        int         cycle = 0;
+        PeriodOfTime time = new PeriodOfTime(1000 * ms);
+        Log.info("started....");
+        try{
+            do{
+                Log.info("hello world: " + cycle++);
+                time.await();
+                done = cycle > 10;
+            }
+            while (!done);
+        }
+        catch(Exception exc){
+            Log.error("Error: ", exc);
+        }
+        catch(Error exc){
+            Log.error("Error: ", exc);
+        }
+        finally{
+            Log.info("ended ...");
+            shutdown(0);
+        }
+    }
+
+    @Override
+    protected void preCheckInterlocks() throws InputInterlockException {
+    }
+
+    @Override
+    protected void postCheckInterlocks() throws OutputInterlockException {
+    }
+
+    @Override
+    protected void inEveryCycleDo() throws ProcessException {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }  
+}
+
+```
+</code></pre>
+
+# 5. Legen Sie eine Java-Klasse mit einer main()-Methode an, über das Modul gestartet werden kann:
+
+<pre><code>
+```java
+import org.apache.log4j.Logger;
+import org.jpac.Module;
+
+public class ElbfischTest {
+    protected static Logger Log = Logger.getLogger("ModuleTester");  
+
+    public static void main(String[] args) {
+        try{
+            Module mainModule = new TestModule("TestModule");
+            mainModule.start();
+        }
+        catch(Exception exc){
+            Log.error("Error: ", exc);
+        }
+        catch(Error exc){
+            Log.error("Error: ", exc);          
+        }
+    }
+}
+```
+</code></pre>
+
+6. Führen Sie ModuleTester aus. Über die Konsole müssten Sie jetzt folgende Ausgaben bekommen:
+
+<pre><code>
+17:38:37,477 [INFO:JPac] >>>>>>> starting automation controller
+17:38:37,477 [INFO:JPac] awaiting start up signal ...
+17:38:37,481 [INFO:main] startCycling requested
+17:38:37,481 [INFO:main] startCycling() acknowledged
+17:38:37,481 [INFO:JPac] >>> starting up in FreeRunning mode ...
+17:38:37,483 [INFO:TestModule] started....
+17:38:37,483 [INFO:TestModule] hello world: 0
+17:38:38,483 [INFO:TestModule] hello world: 1
+17:38:39,483 [INFO:TestModule] hello world: 2
+17:38:40,484 [INFO:TestModule] hello world: 3
+17:38:41,484 [INFO:TestModule] hello world: 4
+17:38:42,484 [INFO:TestModule] hello world: 5
+17:38:43,484 [INFO:TestModule] hello world: 6
+17:38:44,485 [INFO:TestModule] hello world: 7
+17:38:45,485 [INFO:TestModule] hello world: 8
+17:38:46,485 [INFO:TestModule] hello world: 9
+17:38:47,485 [INFO:TestModule] hello world: 10
+17:38:48,485 [INFO:TestModule] ended ...
+17:38:48,486 [INFO:ShutdownHook] shutdown requested. Informing the automation controller ...
+17:38:48,486 [INFO:JPac] shutting down modules ...
+17:38:48,487 [INFO:JPac] ... shutting down modules done
+17:38:48,487 [INFO:JPac] cycle mode               : FreeRunning
+17:38:48,487 [INFO:JPac] cycle time               : 100000000 ns
+17:38:48,487 [INFO:JPac] saving the configuration ...
+17:38:48,505 [INFO:JPac] ... saving of the configuration done
+17:38:48,505 [INFO:JPac] shutdown complete
+17:38:48,587 [INFO:ShutdownHook] shutdown complete
+</code></pre>
+
+Wenn ja, dann haben Sie soeben Ihre erste Elbfisch-Applikation erstellt: Herzlichen Glückwunsch.
