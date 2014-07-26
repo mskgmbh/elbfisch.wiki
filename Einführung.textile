@@ -119,6 +119,7 @@ Das Ereignis hierfür lautet „inputSignalsValid“.
 <pre><code>
 ```java
 inputSignalsValid.await();
+```
 </code></pre>
 
 Anschließend geht das Module in den Zustand „processing“ über, in dem es in einer Schleife einen analogen Eingangswert einliest und invertiert an eine Ausgangssignal wieder ausgibt 
