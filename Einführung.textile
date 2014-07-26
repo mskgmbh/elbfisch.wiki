@@ -128,6 +128,7 @@ Anschließend geht das Module in den Zustand „processing“ über, in dem es i
 ```java
 double value = getAnalogInput().get();
 getAnalogOutput().set( -value);
+```
 </code></pre>
 
 Anschließend wartet es auf die Veränderung des Eingangssignals von mindestens 0.1 einer gegebenen Einheit.
