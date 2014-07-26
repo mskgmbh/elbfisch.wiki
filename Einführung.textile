@@ -136,6 +136,7 @@ Anschließend wartet es auf die Veränderung des Eingangssignals von mindestens 
 <pre><code>
 ```java
 getAnalogInput().changes(value, 0.1).await();
+```
 </code></pre>
 
 Das Modul wird exakt an dieser Stelle wieder aktiviert, sobald das erwartete Ereignis eintritt.
@@ -148,6 +149,7 @@ Diese oben beschriebene Tätigkeit führt dieses Modul unendlich lange innerhalb
       getAnalogOutput().invalidate();
       done = true;
  }
+```
 </code></pre>
 
 Das Modul fällt daraufhin in den Zustand zurück, in dem es auf das Gültigwerden der eigenen Eingangssignale wartet.
@@ -166,6 +168,7 @@ Sobald eine solche Auftritt, werden alle Module automatisch durch das Elbfisch- 
      EmergencyStopAcknowledged esa = new EmergencyStopAcknowledged();
      esa.await();             
  }
+```
 </code></pre>
 
 Unser Beispielmodul bearbeitet diese, indem es zunächst wiederum das eigene Analogausgabesignal auf ungültig setzt und anschließend auf die Aufhebung der Notausbedingung wartet. Wir sehen hier den dritten Zustand dieses Beispielmoduls: „Warten auf die Rücknahme der Notausbedingung“
