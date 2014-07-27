@@ -1,0 +1,2 @@
+<blockquote class="twitter-tweet" lang="en-gb"><p><a href="https://twitter.com/java">@java</a> based framework for automation applications on embedded pc platforms released. visit <a href="http://t.co/Gtf2DHfm7D">http://t.co/Gtf2DHfm7D</a> <a href="https://twitter.com/hashtag/ElbfischOrg?src=hash">#ElbfischOrg</a></p>&mdash; elbfisch.org (@ElbfischOrg) <a href="https://twitter.com/ElbfischOrg/statuses/493437129511677952">July 27, 2014</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
