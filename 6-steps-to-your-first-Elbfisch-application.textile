@@ -1,4 +1,4 @@
-1. Download the Elbfisch binaries org.jpac.jar, org.jpac.plc.jar.
+1. Download the Elbfisch binary "org.jpac.jar":http://www.elbfisch.org/downloads/org.jpac.jar.
 2. Create your project in your Java development environment.
 This should contain the following directories, in addition to those created by the development environment:
 ./cfg
