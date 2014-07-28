@@ -1,4 +1,3 @@
-6 steps to your first Elbfisch application
 1. Download the Elbfisch binaries org.jpac.jar, org.jpac.plc.jar.
 2. Create your project in your Java development environment.
 This should contain the following directories, in addition to those created by the development environment:
