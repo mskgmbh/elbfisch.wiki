@@ -3,7 +3,7 @@ Welcome to the elbfisch wiki!
 Contents:
 
 * "Elbfisch - Eine Einführung":https://github.com/downloads/mskgmbh/elbfisch/Einfuehrung.pdf
-* "Elbfisch - An introduction":https://www.elbfisch.org/docs/introduction.pdf
+* "Elbfisch - An introduction":http://www.elbfisch.org/docs/introduction.pdf
 * "6 Schritte zur ersten Elbfisch-Applikation":https://github.com/mskgmbh/elbfisch/wiki/6-Schritte-zur-ersten-Elbfisch-Applikation
 * "Roadmap":https://github.com/mskgmbh/elbfisch/wiki/Roadmap
 * "API-Dokumentation":http://www.elbfisch.org/javadoc/
