@@ -4,5 +4,5 @@ Contents:
 * "Elbfisch - An introduction":http://www.elbfisch.org/docs/introduction.pdf
 * "6 steps to your first Elbfisch application":https://github.com/mskgmbh/elbfisch/wiki/6-steps-to-your-first-Elbfisch-application
 * "Roadmap":https://github.com/mskgmbh/elbfisch/wiki/Roadmap
-* "API-Dokumentation":http://www.elbfisch.org/javadoc/
+* "API documentation (Javadocs)":http://www.elbfisch.org/javadoc/
 
