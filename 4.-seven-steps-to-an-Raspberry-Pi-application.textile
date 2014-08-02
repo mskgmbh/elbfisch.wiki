@@ -3,7 +3,7 @@ You can learn here:
 * how the gpio of the raspberry can be accessed using elbfisch vioss (versatile input/output subsystem)
 * how elbfisch modules can synchronize on process events.
 
-A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
+**HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
 
 1) Prepare your Raspberry Pi:
 * install Raspbian (Debian Wheezy) ("get it here":http://www.raspberrypi.org/downloads/)
