@@ -1,6 +1,1 @@
-"1)":http://www.raspberrypi.org/downloads/
-"2)":http://www.raspberrypi.org/downloads/
-"3)":http://www.raspberrypi.org/downloads/
-"4)":http://www.raspberrypi.org/downloads/
-"5)":http://www.raspberrypi.org/downloads/
-"6)":http://www.raspberrypi.org/downloads/
+
