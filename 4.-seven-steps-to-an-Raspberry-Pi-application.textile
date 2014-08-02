@@ -16,7 +16,7 @@
 
  A directory named /usr/local/application should show up now with the following contence:
 
-![](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png)
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png!
 
 5) change directory to /usr/local/application
 
@@ -24,7 +24,7 @@
 
 6) shortcircuit pin's 4 and 5 of your Raspberry Pi.
 
-![](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RaspPi.jpg)
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RaspPi.jpg!
 
 7) start the the shell script 
 
@@ -85,12 +85,14 @@ You can stop it by pressing CTRL-C:
 
 It consists of 4 Java classes:
 
-![](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/SamDir.png)
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/SamDir.png!
 
 * **Sample** is the formal main program which is used to instantiate the elbfisch modules
 * **MainModule** is the main module of this elbfisch application. It instantiates the following modules.
 * **TogglePinModule** simply toggles gpio pin#4 of our raspberry pi once a second
 * **ReadbackPinModule** simply waits for gpio pin#5 to toggle and generates an apropriate log message
+
+All elbfisch modules run on separate threads.
 
 Let's begin with the elbfisch module **TogglePinModule**.
 
@@ -187,5 +189,13 @@ public class TogglePinModule extends Module{
 </code></pre>
 
 In it's constructor it instantiates an LogicalOutput instance named **pin4**:
+It is addressed by the uri "raspigpio:/4" which is used by elbfisch vioss (versatile input/output subsystem) to locate it.
 
 <pre><code>pin4 = new LogicalOutput(this, "RaspiOutputPin04", new URI("raspigpio:/4"));</code></pre>
+
+The main activity is done inside the work() method. It first instantiates the process event PeriodOfTime which can be used by an elbfisch module to delay a certain activity for given amount of time (here 1 second). Then it runs into a loop in which simply toggles the pin every second.
+
+<pre><code>pin4.set(!pin4.is(true));</code></pre>
+
+(Every ten'th second the toggle is delayed for 2 seconds.)
+
