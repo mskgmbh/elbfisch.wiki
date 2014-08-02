@@ -315,3 +315,5 @@ and afterwards, in a loop, it wait's for pin#5 to toggle
 If the toggle does not occur within 2 second's a EventTimedoutException is thrown.
 
 As pin#4 and pin#5 are shortcircuited, every time the TogglePinModule changes the state of pin#4 the ReadBackPinModule is invoked by the above mentioned **toggles** event. 
+
+Try out, what happens, if you break the shortcircuit.
