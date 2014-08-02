@@ -2,7 +2,7 @@
 * install Raspbian (Debian Wheezy) ([get it here](http://www.raspberrypi.org/downloads/))
 * install a Java 1.7 using
 
-`>apt-get install oracle-java7-jdk `
+<pre><code>root@raspberrypi:/apt-get install oracle-java7-jdk</code></pre>
 
 2) change directory to /usr/local
 
