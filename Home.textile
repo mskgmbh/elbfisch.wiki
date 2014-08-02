@@ -1,0 +1,6 @@
+**Welcome to the elbfisch wiki!**
+
+"Home":https://github.com/mskgmbh/elbfisch/wiki/1.-Home
+"Tweets":https://github.com/mskgmbh/elbfisch/wiki/2.-Tweets
+"Six steps to your first elbfisch application":https://github.com/mskgmbh/elbfisch/wiki/3.-six-steps-to-your-first-Elbfisch-application
+"seven steps for running an elbfisch application on a Raspberry Pi":https://github.com/mskgmbh/elbfisch/wiki/4.-seven-steps-to-an-Raspberry-Pi-application
