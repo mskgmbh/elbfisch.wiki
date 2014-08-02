@@ -186,10 +186,6 @@ public class TogglePinModule extends Module{
 ```
 </code></pre>
 
-In it's constructor it instantiates an LogicalOutput instance called **pin4**:
+In it's constructor it instantiates an LogicalOutput instance named **pin4**:
 
-<pre><code>
-```java
-pin4 = new LogicalOutput(this, "RaspiOutputPin04", new URI("raspigpio:/4"));
-```
-</code></pre>
+<pre><code>```java pin4 = new LogicalOutput(this, "RaspiOutputPin04", new URI("raspigpio:/4"));```</code>/pre>
