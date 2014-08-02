@@ -318,7 +318,7 @@ As pin#4 and pin#5 are shortcircuited, every time the TogglePinModule changes th
 
 Try out, what happens, if you break the shortcircuit
 
-The **MainModule** in this simple application is trivial. It simply instantiates the two modules mentioned above and in its work() method it simply waits for event, which can not ocurr (ImpossibleEvent()) 
+The **MainModule** in this application is trivial. It instantiates the two modules mentioned above and, in its work() method, it simply waits for an event, which can not ocurr (ImpossibleEvent()) 
 Have a brief look at it:
 
 <pre><code>
