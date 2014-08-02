@@ -92,6 +92,8 @@ It consists of 4 Java classes:
 * **TogglePinModule** simply toggles gpio pin#4 of our raspberry pi once a second
 * **ReadbackPinModule** simply waits for gpio pin#5 to toggle and generates an apropriate log message
 
+Let's begin with the elbfisch module **TogglePinModule**.
+
 <pre><code>
 ```java
 /**
@@ -181,5 +183,13 @@ public class TogglePinModule extends Module{
         throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
     }
 }
+```
+</code></pre>
+
+In it's constructor it instantiates an LogicalOutput instance called **pin4**:
+
+<pre><code>
+```java
+pin4 = new LogicalOutput(this, "RaspiOutputPin04", new URI("raspigpio:/4"));
 ```
 </code></pre>
