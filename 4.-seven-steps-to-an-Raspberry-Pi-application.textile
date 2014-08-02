@@ -197,5 +197,5 @@ The main activity is done inside the work() method. It first instantiates the pr
 
 <pre><code>pin4.set(!pin4.is(true));</code></pre>
 
-(Every ten'th second the toggle is delayed for another 2 seconds.)
+(Every ten'th second the toggle is delayed for another 2 seconds (extendedToggleTime).)
 
