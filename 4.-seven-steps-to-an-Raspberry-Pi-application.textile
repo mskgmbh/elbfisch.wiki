@@ -15,7 +15,7 @@ A brief description of more elbfisch features you can find "here":http://www.ras
 
 <pre><code>root@raspberrypi:/#cd /usr/local</code></pre>
 
-3) Download the tarball "RaspberryPiSample.tar":http://RaspberryPiSample.tar.
+3) Download the tarball "RaspberryPiSample.tar":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/RaspberryPiSample.tar
 
 4) extract the tarball 
 
