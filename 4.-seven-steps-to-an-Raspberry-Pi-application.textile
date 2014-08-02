@@ -412,7 +412,8 @@ The **Sample** class serves as the main program by simply instantiating the Main
 
 
 <pre><code>
-```java/**
+```java
+/**
  * PROJECT   : Elbfisch - java process automation controller (jPac)
  * MODULE    : Sample.java
  * VERSION   : -
