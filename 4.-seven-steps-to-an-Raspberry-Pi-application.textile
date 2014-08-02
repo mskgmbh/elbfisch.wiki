@@ -6,13 +6,13 @@
 
 2) change directory to /usr/local
 
-`root@raspberrypi:/#cd /usr/local`
+<pre><code>root@raspberrypi:/#cd /usr/local</code></pre>
 
 3) Download the tarball "RaspberryPiSample.tar":http://RaspberryPiSample.tar.
 
 4) extract the tarball 
 
-`root@raspberrypi:/usr/local# tar -xzf ./RaspberryPiSample.tar`
+<pre><code>root@raspberrypi:/usr/local# tar -xzf ./RaspberryPiSample.tar</code></pre>
 
  A directory named /usr/local/application should show up now with the following contence:
 
@@ -20,7 +20,7 @@
 
 5) change directory to /usr/local/application
 
-`root@raspberrypi:/usr/local#cd ./application`
+<pre><code>root@raspberrypi:/usr/local#cd ./application</code></pre>
 
 6) shortcircuit pin's 4 and 5 of your Raspberry Pi.
 
@@ -28,7 +28,7 @@
 
 7) start the the shell script 
 
-`root@raspberrypi:/usr/local/application# ./applicationloop.sh` 
+<pre><code>root@raspberrypi:/usr/local/application# ./applicationloop.sh</code></pre> 
 
 and look what you get on your console:
 
