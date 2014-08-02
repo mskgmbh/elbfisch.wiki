@@ -81,7 +81,7 @@ You can stop it by pressing CTRL-C:
 16:51:23,110 [INFO:ShutdownHook] shutdown complete
 </code></pre>
 
-### Let's take a closer look at our s(a)imple elbfisch application.
+**Let's take a closer look at our s(a)imple elbfisch application.**
 
 It consists of 4 Java classes:
 
