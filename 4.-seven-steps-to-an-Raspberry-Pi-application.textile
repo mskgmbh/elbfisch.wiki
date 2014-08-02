@@ -94,7 +94,6 @@ It consists of 4 Java classes:
 
 <pre><code>
 ```java
-
 /**
  * PROJECT   : Elbfisch - java process automation controller (jPac)
  * MODULE    : TogglePinModule.java
@@ -181,6 +180,6 @@ public class TogglePinModule extends Module{
     protected void inEveryCycleDo() throws ProcessException {
         throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
     }
-```
 }
+```
 </code></pre>
