@@ -21,7 +21,7 @@ You can learn here:
 
 <pre><code>root@raspberrypi:/usr/local# tar -xzf ./RaspberryPiSample.tar</code></pre>
 
- A directory named /usr/local/application should show up now with the following contence:
+ A directory named /usr/local/application should show up now with the following contents:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png!
 
