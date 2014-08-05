@@ -200,7 +200,7 @@ It is addressed by the uri "raspigpio:/4" which is used by elbfisch vioss (versa
 
 <pre><code>pin4 = new LogicalOutput(this, "RaspiOutputPin04", new URI("raspigpio:/4"));</code></pre>
 
-The main activity is done inside the work() method. It first instantiates the process event PeriodOfTime which can be used by an elbfisch module to delay a certain activity for given amount of time (here 1 second). Then it runs into a loop in which simply toggles the pin every second.
+The main activity is done inside the work() method. It first instantiates the process event PeriodOfTime which can be used by an elbfisch module to delay a certain activity for given amount of time (here 1 second). Then it runs into a loop in which it simply toggles the pin every second.
 
 <pre><code>pin4.set(!pin4.is(true));</code></pre>
 
