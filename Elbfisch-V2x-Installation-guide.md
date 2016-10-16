@@ -1,14 +1,11 @@
 You can learn here:
 * how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
-* how to run an Elbfisch application
-* how to use JavaFX controls to build user interfaces on top of your Elbfisch application
-* how to use OPC UA to interface with other OPC UA clients and servers
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-Prerequisites:
+**Prerequisites:**
 
 * java version "1.8.0_101" or later installed on the target machine. Check by
 
