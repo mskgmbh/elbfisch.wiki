@@ -23,4 +23,4 @@
 
  A directory named ElbfischV2x should show up with the following contents:
 
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ElbfischV2x.png!
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ElbfischV2x.png
