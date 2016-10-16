@@ -9,21 +9,11 @@ You can learn here:
 
 1) If not already done, "install Elbfisch V2x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide
 
-2) change to directory ./ElbfischV2x/samples/fx and have a look at readme.txt. You will find several command lines you can easliy check out by typing (for example)
-
-<pre><code>>./launch.sh org.jpac.fx.test.ToggleButtonTester</code></pre>
-
-All source code can be found in ./src
-
-*Using Dashboards*
-
-Dashboards assist you, to test and observe your Elbfisch application.
-
-Try out 
+2) change to directory ./ElbfischV2x/samples/fx and try type
 
 <pre><code>>./launch.sh org.jpac.fx.test.DashboardLauncherTester</code></pre>
 
-The following dialog shows up:
+The dashboard launcher shows up:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardLauncher.png!
 
@@ -75,12 +65,12 @@ Edit Main.decimalSignal, Main.signedIntegerSignal, Main.charStringSignal, too to
 If the entered values are invalid they are displayed red.
 If the values shown in the edit column do not reflect the actual values inside the module, they are displayed blue.
 
+Use the context menue to invalidate signals.
+
 Play with it.
 
-*OPC UA samples:*
-
-change to directory ./ElbfischV2x/samples/opcuaclient and type
-
-<pre><code>>./launch.sh com.msk.test.ClientTester</code></pre>
-
 All source code can be found in ./src
+
+*Creating new dasboards*
+
+On the dasboard launcher click "create new".
