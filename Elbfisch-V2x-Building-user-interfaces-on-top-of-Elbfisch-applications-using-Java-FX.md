@@ -56,18 +56,17 @@ Now the dashboard named "all" is displayed which shows a list of all signals ava
 Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background. It consist of one Elbfisch module called "Main" 
 which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
 
-<pre><code>
+<pre><code>```java
     this.toggleSignal        = new Logical(this,"toggleSignal");
     this.decimalSignal       = new Decimal(this,"decimalSignal");
     this.signedIntegerSignal = new SignedInteger(this,"signedIntegerSignal");
     this.charStringSignal    = new CharString(this,"charStringSignal");
     this.cycleCounter        = new SignedInteger(this,"cycleCounter");
-</code></pre>
+```</code></pre>
 
 Our module "Main" does not do very useful things. It simply increments its signal Main.cycleCounter which is reflected on the dashboard:
 
-<pre><code>
-```java
+<pre><code>```java
     @Override
     protected void work() throws ProcessException {
         int       i         = 0;
@@ -85,8 +84,7 @@ Our module "Main" does not do very useful things. It simply increments its signa
             Log.info("stopped");
         }
     }
-```
-</code></pre>
+```</code></pre>
 
 Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()s the next process event, 
 which in this example is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
