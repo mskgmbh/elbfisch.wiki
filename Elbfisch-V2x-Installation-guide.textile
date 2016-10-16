@@ -15,11 +15,11 @@
 
 1) Change to a working directory of your choice
 
-2) Download the tarball "ElbfischV2x.tar":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/ElbfischV2x.tar and place it inside your working directory
+2) Download the tarball "ElbfischV2x.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/ElbfischV2x.tgz and place it inside your working directory
 
 3) extract the tarball 
 
-<pre><code>>tar -xzf ./ElbfischV2x.tar</code></pre>
+<pre><code>>tar -xzf ./ElbfischV2x.tgz</code></pre>
 
  A directory named ElbfischV2x should show up with the following contents:
 
