@@ -1,4 +1,4 @@
-You can learn here:
+**You can learn here:**
 * how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
@@ -11,6 +11,7 @@ You can learn here:
 
 <pre><code>>java -version</code></pre>
 
+**Installation:**
 
 1) Change to a working directory of your choice
 
