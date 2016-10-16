@@ -65,7 +65,7 @@ which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx
 ```
 Our module "Main" does not do very useful things. It simply increments its signal Main.cycleCounter which is reflected on the dashboard:
 
-<pre><code>```java
+```java
     @Override
     protected void work() throws ProcessException {
         int       i         = 0;
@@ -83,8 +83,7 @@ Our module "Main" does not do very useful things. It simply increments its signa
             Log.info("stopped");
         }
     }
-```</code></pre>
-
+```
 Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()s the next process event, 
 which in this example is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
 
