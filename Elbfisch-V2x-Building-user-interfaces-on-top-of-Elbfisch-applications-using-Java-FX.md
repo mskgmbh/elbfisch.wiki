@@ -7,7 +7,7 @@ You can learn here:
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-Install Elbfisch V2x following the instructions in 
+If not already done, "install Elbfisch V2x":https://github.com/mskgmbh/elbfisch/wiki/6-steps-to-your-first-Elbfisch-application
 
 *JavaFX samples:*
 
