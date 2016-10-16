@@ -63,7 +63,7 @@ which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx
     this.charStringSignal    = new CharString(this,"charStringSignal");
     this.cycleCounter        = new SignedInteger(this,"cycleCounter");
 ```
-Our module "Main" does not do very useful things. It simply increments its signal Main.cycleCounter which is reflected on the dashboard:
+Our module "Main" does not do very useful things. It simply increments its signal Main.cycleCounter:
 
 ```java
     @Override
@@ -84,17 +84,16 @@ Our module "Main" does not do very useful things. It simply increments its signa
         }
     }
 ```
-Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()s the next process event, 
-which in this example is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
+Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()'s the next process event. Which in this example is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
 
-All signal marked with an exclamation marked are currently invalid. In this example never set to a value.
+All signals marked with an exclamation mark are currently invalid. In this example they were never set to a value.
 
-Try out toggling Main.toggleSignal by pressing the button in the edit column
+Try out toggling Main.toggleSignal by pressing the button in the edit column.
 
-Do the same for Main.decimalSignal, Main.signedIntegerSignal, Main.charStringSignal
+Edit Main.decimalSignal, Main.signedIntegerSignal, Main.charStringSignal, too to see what happens.
 
 If the entered values are invalid they are displayed red.
-If the values shown in the edit column do not reflect the actual values inside module, they are displayed blue.
+If the values shown in the edit column do not reflect the actual values inside the module, they are displayed blue.
 
 Play with it.
 
