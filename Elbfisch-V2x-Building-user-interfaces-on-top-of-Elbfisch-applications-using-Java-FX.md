@@ -41,7 +41,7 @@ Dashboards assist you, to test and observe your Elbfisch application.
 
 Try out 
 
-<pre><code>>>./launch.sh org.jpac.fx.test.DashboardLauncherTester</code></pre>
+<pre><code>>./launch.sh org.jpac.fx.test.DashboardLauncherTester</code></pre>
 
 The following dialog shows up:
 
