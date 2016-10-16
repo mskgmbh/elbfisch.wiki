@@ -56,7 +56,7 @@ Now the dashboard named "all" is displayed which shows a list of all signals ava
 Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background. It consist of one Elbfisch module called "Main" 
 which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
 
-<pre><code>```java
+<pre><code>```javascript
     this.toggleSignal        = new Logical(this,"toggleSignal");
     this.decimalSignal       = new Decimal(this,"decimalSignal");
     this.signedIntegerSignal = new SignedInteger(this,"signedIntegerSignal");
