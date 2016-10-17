@@ -56,7 +56,7 @@ Our module "Main" does not do very useful things. It simply increments its signa
         }
     }
 ```
-Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()'s the next process event. Which in this example is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
+Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()'s the next process event. In this example this is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
 
 All signals marked with an exclamation mark are currently invalid. In this example they were never set to a value.
 
