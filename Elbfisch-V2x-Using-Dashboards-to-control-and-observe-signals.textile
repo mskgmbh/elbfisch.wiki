@@ -1,7 +1,7 @@
 You can learn here:
 * how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
 * how to run an Elbfisch application
-* how to use JavaFX controls to build user interfaces on top of your Elbfisch application
+* how to use dashboards to observe and control signals of your Elbfisch application
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
 
