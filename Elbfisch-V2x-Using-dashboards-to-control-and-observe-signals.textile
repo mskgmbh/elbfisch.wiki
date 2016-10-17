@@ -1,5 +1,5 @@
 **You can learn here:**
-* how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
+* how to install an Elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
 * how to run an Elbfisch application
 * how to use dashboards to observe and control signals of your Elbfisch application
 
@@ -7,7 +7,7 @@
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-**What to do:**
+**Using dashboards:**
 
 1) If not already done, "install Elbfisch V2x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide
 
@@ -76,3 +76,36 @@ All source code can be found in ./src
 *Creating new dasboards*
 
 On the dasboard launcher click "create new".
+
+The dashboard editor shows up
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditor.png!
+
+Enter an '*' (which actually a wild card character) into the entry field at the top of the dialog and press enter.
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorAll.png!
+
+The table beneath it is filled up with all signals available in this small sample application.
+
+Deselect certain signals or modify the search string for example by entering 'Signal' to just select the user defined signals to be taken over to the new dashboard.
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorUserSignalsOnly.png!
+
+Enter the name of the new dashboard (i.e. 'UserSignalsOnly') into the entry field at the bottom of the dialog and press 'create dashboard' to create it.
+
+The new dashboard is displayed.
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardUserSignalsOnly.png!
+
+Its name appears in the list of launchable dashboards inside the dashboard launcher. 
+
+On closing the dashboard launcher the last state of all dashboards is stored to disk.
+
+```
+./cfg/dashboards/*.dbd
+```
+**That's it !**
+
+
+
+
