@@ -22,10 +22,9 @@ The dashboard launcher shows up:
 It display a list of dashboards. In our case actually only one dashboard named "all" is available. Select it and press "launch selected".
 
 Now the dashboard named "all" is displayed which shows a list of all signals available in our small Elbfisch application. 
-
+Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background. 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardAll.png!
-
-Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background. It consist of one Elbfisch module called "Main" 
+It consist of one Elbfisch module called "Main" 
 which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
 
 ```java
