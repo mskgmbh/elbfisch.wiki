@@ -64,7 +64,7 @@ Try out toggling Main.toggleSignal by pressing the button in the edit column.
 
 Edit Main.decimalSignal, Main.signedIntegerSignal, Main.charStringSignal, too to see what happens.
 
-If the entered values are invalid they are displayed red.
+If the entered values are syntactically invalid or out of range they are displayed red.
 If the values shown in the edit column do not reflect the actual values inside the module, they are displayed blue.
 
 Use the context menue to invalidate signals.
