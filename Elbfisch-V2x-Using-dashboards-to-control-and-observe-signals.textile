@@ -104,6 +104,8 @@ On closing the dashboard launcher the last state of all dashboards is stored to 
 ```
 ./cfg/dashboards/*.dbd
 ```
+All created dashboards can be displayed simultaneously and freely arranged on the screen.
+
 **That's it !**
 
 
