@@ -81,7 +81,7 @@ The dashboard editor shows up
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditor.png!
 
-Enter an '*' (which actually a wild card character) into the entry field at the top of the dialog and press enter.
+Enter an '*' (which actually serves as a wild card character) into the entry field at the top of the dialog and press enter.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorAll.png!
 
