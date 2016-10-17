@@ -26,8 +26,7 @@ Press "connect" to attach it to the signals of the Elbfisch application which cu
  
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardAll.png!
 
-It consist of one Elbfisch module called "Main" 
-which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
+It consist of one Elbfisch module called "Main" which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
 
 ```java
     this.toggleSignal        = new Logical(this,"toggleSignal");
