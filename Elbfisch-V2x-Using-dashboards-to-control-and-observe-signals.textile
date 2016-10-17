@@ -87,7 +87,7 @@ Enter an '*' (which actually serves as a wild card character) into the entry fie
 
 The table beneath is filled up with all signals available in this small sample application.
 
-Deselect certain signals or modify the search string for example by entering a partial qualified identifier to just select the user defined signals to be taken over to the new dashboard.
+Deselect certain signals or modify the search string for example by entering a partial qualified identifier to just select a subset of the signals to be taken over to the new dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorUserSignalsOnly.png!
 
