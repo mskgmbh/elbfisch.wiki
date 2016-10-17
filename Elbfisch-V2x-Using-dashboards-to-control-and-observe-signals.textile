@@ -23,7 +23,7 @@ It display a list of dashboards. In our case actually only one dashboard named "
 
 Now the dashboard named "all" is displayed which shows a list of all signals available in our small Elbfisch application. 
 
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Dashboard.png!
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardAll.png!
 
 Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background. It consist of one Elbfisch module called "Main" 
 which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
