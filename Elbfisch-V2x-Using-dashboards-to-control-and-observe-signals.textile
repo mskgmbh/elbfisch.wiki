@@ -91,7 +91,7 @@ Deselect certain signals or modify the search string for example by entering a p
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorUserSignalsOnly.png!
 
-Enter the name of the new dashboard (i.e. 'UserSignalsOnly') into the entry field at the bottom of the dialog and press 'create dashboard' to create it.
+Enter the name of the new dashboard (i.e. 'UserDefinedSignals') into the entry field at the bottom of the dialog and press 'create dashboard' to create it.
 
 The new dashboard is displayed.
 
