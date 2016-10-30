@@ -1,5 +1,6 @@
 **You can learn here:**
 * how to access signals of an Elbfisch application using OPC UA
+* how to access signals from an OPC UA server as using your Elbfish application as an OPC UA client
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
 
