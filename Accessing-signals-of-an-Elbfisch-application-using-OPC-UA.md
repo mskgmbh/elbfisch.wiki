@@ -88,6 +88,7 @@ Other procotols, such as Beckhoffs ADS could be used in parallel.
         </IOHandler>
 </org.jpac.vioss>
 ```
+Look at the source code of both server and client and see, how they communicate to each other. Feel free to modify the code and play with it. 
 
 **That's it !**
 
