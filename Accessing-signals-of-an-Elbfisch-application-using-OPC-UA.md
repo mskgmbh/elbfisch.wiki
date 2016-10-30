@@ -17,6 +17,25 @@ The dashboard launcher shows up. Select the "server" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardServer.png!
 
+The server application is running.
+
+3) open an new terminal session, change to directory ./ElbfischV2x/samples/opcuaserver and type
+
+<pre><code>>./launch.sh com.msk.test.ClientTester</code></pre>
+
+The dashboard launcher shows up. Select the "client" dashboard.
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardClient.png!
+
+The client application is running and instantly starts to communicate with the server as can be observed on the dashboards.
+
+
+
+
+
+
+
+
 It displays a list of dashboards. In our case actually only one dashboard named "all" is available. Select it and press "launch selected".
 
 Now the dashboard named "all" is displayed which shows a list of all signals available in our small Elbfisch application. 
