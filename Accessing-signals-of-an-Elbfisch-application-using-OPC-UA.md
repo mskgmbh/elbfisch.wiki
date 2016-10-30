@@ -77,7 +77,7 @@ It implements the following signals, which all refer to an external server defin
             analogValue = new IoDecimal(this, "analogValue", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.analogValue"), IoDirection.INPUT, 10.0, null, 2, false);
 ```
 These signals can internally be used as normal Elbfisch signals. The communication to the external server is transparent to your application code. The only thing you have to do is to place the following lines into the clients ./cfg/org.jpac.Configuration.xml.
-The tag <opc.tcp>... tells the vioss (versatile input output subsystem) of the Elbfisch runtime system to use the given driver if it encounters IoSignals with URIs referencing the protocol "opc.tcp".
+The tag ```xml<opc.tcp>...``` tells the vioss (versatile input output subsystem) of the Elbfisch runtime system to use the given driver if it encounters IoSignals with URIs referencing the protocol "opc.tcp".
 
 ```xml
 <org.jpac.vioss>
