@@ -16,7 +16,6 @@
 The dashboard launcher shows up. Select the "server" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardServer.png!
-
 The server application is running.
 
 3) open an new shell, change to directory ./ElbfischV2x/samples/opcuaclient and type
@@ -26,7 +25,6 @@ The server application is running.
 The dashboard launcher shows up. Select the "client" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardClient.png!
-
 The client application is running and instantly starts to communicate with the server as can be observed on the dashboards.
 
 How do server and client manage to exchange signals ?
