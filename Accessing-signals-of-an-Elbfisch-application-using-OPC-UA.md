@@ -46,7 +46,7 @@ The only thing, you have to do is to enable the OPC UA service in ./cfg/org.jpac
 ```xml
 ...
     <org.jpac.JPac>
-				...
+...
         <OpcUa>
             <ServiceEnabled comment="enables the opc ua service">true</ServiceEnabled>
             <ServicePort comment="port over which the opc ua service is provided">12685</ServicePort>
@@ -58,11 +58,9 @@ The only thing, you have to do is to enable the OPC UA service in ./cfg/org.jpac
                 <!--BindAddress comment="bind address">192.168.0.52</BindAddress-->
             </BindAddresses>
         </OpcUa>
-				...
+...
     </org.jpac.JPac>
 ...
-
-
 ```
 
 
