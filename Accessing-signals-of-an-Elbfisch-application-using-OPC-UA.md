@@ -19,7 +19,7 @@ The dashboard launcher shows up. Select the "server" dashboard.
 
 The server application is running.
 
-3) open an new terminal session, change to directory ./ElbfischV2x/samples/opcuaserver and type
+3) open an new shell, change to directory ./ElbfischV2x/samples/opcuaclient and type
 
 <pre><code>>./launch.sh com.msk.test.ClientTester</code></pre>
 
@@ -29,30 +29,42 @@ The dashboard launcher shows up. Select the "client" dashboard.
 
 The client application is running and instantly starts to communicate with the server as can be observed on the dashboards.
 
+How do server and client manage to exchange signals ?
 
-
-
-
-
-
-
-It displays a list of dashboards. In our case actually only one dashboard named "all" is available. Select it and press "launch selected".
-
-Now the dashboard named "all" is displayed which shows a list of all signals available in our small Elbfisch application. 
-Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background.
- 
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardAll.png!
-
-It consist of one Elbfisch module called "Main" which owns all of the signals shown by the dashboard (Have a look at org/jpac/fx/test/SignalTableTestModule.java for its implementation).
+Let's first have a look on the server. In this example it implements one Elbfisch module (./src/com/msk/test/ServerMain.java).
+ServerMain owns the following signals:
 
 ```java
-    this.toggleSignal        = new Logical(this,"toggleSignal");
-    this.decimalSignal       = new Decimal(this,"decimalSignal");
-    this.signedIntegerSignal = new SignedInteger(this,"signedIntegerSignal");
-    this.charStringSignal    = new CharString(this,"charStringSignal");
-    this.cycleCounter        = new SignedInteger(this,"cycleCounter");
+   toggle      = new Logical(this,"toggle" ,false);
+   lastCommand = new SignedInteger(this,"lastCommand");
+   analogValue = new Decimal(this,"analogValue");
+   comment     = new CharString(this,"comment");
+   handshake   = new Handshake(this, "handshake", null);
 ```
-Our module "Main" does not do very useful things. It simply increments its signal Main.cycleCounter:
+which all can be accessed via OPC UA.
+The only thing, you have to do is to enable the OPC UA service in ./cfg/org.jpac.Configuration.xml
+```xml
+...
+    <org.jpac.JPac>
+				...
+        <OpcUa>
+            <ServiceEnabled comment="enables the opc ua service">true</ServiceEnabled>
+            <ServicePort comment="port over which the opc ua service is provided">12685</ServicePort>
+            <ServiceName comment="name of the server instance">elbfisch</ServiceName>
+            <MinSupportedSampleRate comment="minimum supported sample rate">10.0</MinSupportedSampleRate>
+            <DefaultAccessLevel comment="access levels can be NONE,READ_ONLY,READ_WRITE">READ_WRITE</DefaultAccessLevel>
+            <BindAddresses>
+                <BindAddress comment="bind address">localhost</BindAddress>
+                <!--BindAddress comment="bind address">192.168.0.52</BindAddress-->
+            </BindAddresses>
+        </OpcUa>
+				...
+    </org.jpac.JPac>
+...
+
+
+```
+
 
 ```java
     @Override
