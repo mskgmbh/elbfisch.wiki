@@ -67,74 +67,15 @@ If you follow the example above, your Elbfisch application will offer its servic
 
 <pre><code>opc.tcp://localhost:12685/elbfisch/</code></pre>
 
+Now turn your attention to our small OPC UA client (./src/com/msk/test/ClientMain.java)
+It implements the following signals, which all refer to an external server defined by the given URI 
 ```java
-    @Override
-    protected void work() throws ProcessException {
-        int       i         = 0;
-        try{
-            Log.info("started");
-            do{
-                cycleCounter.set(i++);
-                oneSecond.await();     //line 70
-                cycleCounter.set(i++);
-                oneSecond.await();     //line 72  
-            }
-            while(true);
-        }
-        finally{
-            Log.info("stopped");
-        }
-    }
+            toggle      = new IoLogical(this, "toggle", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.toggle"), IoDirection.INPUT, 10.0, null, 2, false);
+            lastCommand = new IoSignedInteger(this, "lastCommand", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.lastCommand"), IoDirection.INPUT, 10.0, null, 2, false);
+            handshake   = new Handshake(this, "handshake", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.handshake"), 10.0, null, 2, false);
+            comment     = new IoCharString(this, "comment", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.comment"), IoDirection.INPUT, 10.0, null, 2, false);
+            analogValue = new IoDecimal(this, "analogValue", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.analogValue"), IoDirection.INPUT, 10.0, null, 2, false);
 ```
-Now have a look on the :StackTrace signals. They help us finding out, on which program line the module currently await()'s the next process event. In this example this is simply the expiration of a period of time (1 sec). See the line number change between 70 and 72 on the dashboard.
-
-All signals marked with an exclamation mark are currently invalid. In this example they were never set to a value.
-
-Try out toggling Main.toggleSignal by pressing the button in the edit column.
-
-Edit Main.decimalSignal, Main.signedIntegerSignal, Main.charStringSignal, too to see what happens.
-
-If the entered values are syntactically invalid or out of range they are displayed red.
-If the values shown in the edit column do not reflect the actual values inside the module, they are displayed blue.
-
-Use the context menue to invalidate signals.
-
-Play with it.
-
-All source code can be found in ./src
-
-*Creating new dasboards*
-
-On the dasboard launcher click "create new".
-
-The dashboard editor shows up
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditor.png!
-
-Enter an '*' (which actually serves as a wild card character) into the entry field at the top of the dialog and press enter.
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DasboardEditorAll.png!
-
-The table beneath is filled up with all signals available in this small sample application.
-
-Deselect certain signals or modify the search string for example by entering a partial qualified identifier to just select a subset of the signals to be taken over to the new dashboard.
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardEditorUserSignalsOnly.png!
-
-Enter the name of the new dashboard (i.e. 'UserDefinedSignals') into the entry field at the bottom of the dialog and press 'create dashboard' to create it.
-
-The new dashboard is displayed.
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardUserSignalsOnly.png!
-
-Its name appears in the list of launchable dashboards inside the dashboard launcher. 
-
-On closing the dashboard launcher the last state of all dashboards is stored to disk.
-
-```
-./cfg/dashboards/*.dbd
-```
-All created dashboards can be displayed simultaneously and freely arranged on the screen.
 
 **That's it !**
 
