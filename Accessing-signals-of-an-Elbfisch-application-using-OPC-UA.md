@@ -11,7 +11,7 @@
 
 2) change to directory ./ElbfischV2x/samples/opcuaserver and type
 
-<pre><code>>>./launch.sh com.msk.test.ServerTester</code></pre>
+<pre><code>>./launch.sh com.msk.test.ServerTester</code></pre>
 
 The dashboard launcher shows up. Select the "server" dashboard.
 
