@@ -42,7 +42,8 @@ ServerMain owns the following signals:
    handshake   = new Handshake(this, "handshake", null);
 ```
 which all can be accessed via OPC UA.
-The only thing, you have to do is to enable the OPC UA service in ./cfg/org.jpac.Configuration.xml
+The only thing, you have to do is to enable the OPC UA service inside ./cfg/org.jpac.Configuration.xml.
+
 ```xml
 ...
     <org.jpac.JPac>
@@ -62,7 +63,9 @@ The only thing, you have to do is to enable the OPC UA service in ./cfg/org.jpac
     </org.jpac.JPac>
 ...
 ```
+If you follow the example above, your Elbfisch application will offer its service under the URL
 
+<pre><code>opc.tcp://localhost:12685/elbfisch/</code></pre>
 
 ```java
     @Override
