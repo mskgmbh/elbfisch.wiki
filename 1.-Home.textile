@@ -5,4 +5,5 @@ Contents:
 * "6 steps to your first Elbfisch application":https://github.com/mskgmbh/elbfisch/wiki/6-steps-to-your-first-Elbfisch-application
 * "Roadmap":https://github.com/mskgmbh/elbfisch/wiki/Roadmap
 * "API documentation (Javadocs)":http://www.elbfisch.org/javadoc/
+* "Using dashboards to control and observe Elbfisch signals":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Using-dashboards-to-control-and-observe-signals
 
