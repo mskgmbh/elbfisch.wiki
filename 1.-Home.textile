@@ -6,5 +6,5 @@ Contents:
 * "Roadmap":https://github.com/mskgmbh/elbfisch/wiki/Roadmap
 * "API documentation (Javadocs)":http://www.elbfisch.org/javadoc/
 * "Using dashboards to control and observe Elbfisch signals":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Using-dashboards-to-control-and-observe-signals
-* "OPC UA both server and client side using Elbfisch":https://github.com/mskgmbh/elbfisch/wiki/Accessing-signals-of-an-Elbfisch-application-using-OPC-UA
+* "OPC UA: both server and client side using Elbfisch":https://github.com/mskgmbh/elbfisch/wiki/Accessing-signals-of-an-Elbfisch-application-using-OPC-UA
 
