@@ -29,4 +29,4 @@
 
 *Here you are ! Elbfisch is ready to swim.*
 
-Follow the diverse tutorials concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
+Follow the **HINT:** "diverse tutorials":http://www.elbfisch.org/docs/ElbfischLecture.pdf concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
