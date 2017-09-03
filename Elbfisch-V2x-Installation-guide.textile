@@ -15,7 +15,7 @@
 
 1) Change to a working directory of your choice
 
-2) Download the tarball "ElbfischV2x.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/ElbfischV2x.tgz and place it inside your working directory
+2) Download the tarball "ElbfischV2x.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/ElbfischV2.1.tgz and place it inside your working directory
 
 3) extract the tarball 
 
