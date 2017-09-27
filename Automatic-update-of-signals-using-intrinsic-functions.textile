@@ -5,7 +5,7 @@
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-Intrinsic functions are available with Elbfisch V2.x. Download latest version "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
+Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide on how to install the latest version
 
 
 *That's all you need to know !*
