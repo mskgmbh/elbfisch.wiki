@@ -7,6 +7,66 @@
 
 Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide on how to install the latest version
 
- 
+ <pre><code>
+```java
+import org.jpac.InputInterlockException;
+import org.jpac.Module;
+import org.jpac.OutputInterlockException;
+import org.jpac.PeriodOfTime;
+import org.jpac.ProcessException;
+
+public class TestModule extends Module{
+  
+    public TestModule(String name){
+        super(null, name);
+    }
+  
+    @Override
+    public void start(){
+        super.start();
+    }
+
+    @Override
+    protected void work() throws ProcessException {
+        boolean done = false;
+        int         cycle = 0;
+        PeriodOfTime time = new PeriodOfTime(1000 * ms);
+        Log.info("started....");
+        try{
+            do{
+                Log.info("hello world: " + cycle++);
+                time.await();
+                done = cycle > 10;
+            }
+            while (!done);
+        }
+        catch(Exception exc){
+            Log.error("Error: ", exc);
+        }
+        catch(Error exc){
+            Log.error("Error: ", exc);
+        }
+        finally{
+            Log.info("ended ...");
+            shutdown(0);
+        }
+    }
+
+    @Override
+    protected void preCheckInterlocks() throws InputInterlockException {
+    }
+
+    @Override
+    protected void postCheckInterlocks() throws OutputInterlockException {
+    }
+
+    @Override
+    protected void inEveryCycleDo() throws ProcessException {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }  
+}
+
+```
+</code></pre>
 
 *That's all you need to know !*
