@@ -8,4 +8,4 @@
 "Using dashboards to control and observe Elbfisch signals":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Using-dashboards-to-control-and-observe-signals
 "Seven steps for running an elbfisch application on a Raspberry Pi":https://github.com/mskgmbh/elbfisch/wiki/4.-seven-steps-to-an-Raspberry-Pi-application
 "Javadocs":http://www.elbfisch.org/javadoc/
-"automatic update of signals using intrinsic functions":https://github.com/mskgmbh/elbfisch/wiki/automatic-update-of-signals-using-intrinsic-functions
+"Automatic update of signals using intrinsic functions":https://github.com/mskgmbh/elbfisch/wiki/automatic-update-of-signals-using-intrinsic-functions
