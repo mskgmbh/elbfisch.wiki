@@ -1,3 +1,4 @@
+"Home":https://github.com/mskgmbh/elbfisch/wiki
 **You can learn here:**
 * how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
 
