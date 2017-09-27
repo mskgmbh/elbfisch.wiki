@@ -9,16 +9,13 @@ Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github
 
  <pre><code>
 ```java
-import org.jpac.InputInterlockException;
-import org.jpac.Module;
-import org.jpac.OutputInterlockException;
-import org.jpac.PeriodOfTime;
-import org.jpac.ProcessException;
 
+....
 public class TestModule extends Module{
   
     public TestModule(String name){
         super(null, name);
+
     }
   
     @Override
