@@ -1,5 +1,5 @@
 **You can learn here:**
-* how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
+* how to use intrinsic functions to automatically update signals from cycle to cycle
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
 
@@ -27,6 +27,4 @@
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ElbfischV2x.png!
 
 
-*Here you are ! Elbfisch is ready to swim.*
-
-Follow "diverse tutorials":https://github.com/mskgmbh/elbfisch/wiki concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
+*That's all you need to know !*
