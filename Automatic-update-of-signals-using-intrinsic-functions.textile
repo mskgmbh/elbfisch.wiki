@@ -5,26 +5,7 @@
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-**Prerequisites:**
-
-* java version "1.8.0_101" or later installed on the target machine. Check by
-
-<pre><code>>java -version</code></pre>
-
-**If you want to install the latest version of Elbfisch:**
-
-1) Change to a working directory of your choice
-
-2) Download the tarball "ElbfischV2x.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads and place it inside your working directory
-
-3) extract the tarball 
-
-<pre><code>>tar -xzf ./ElbfischV2x.tgz</code></pre>
-
- A directory named ElbfischV2x should show up with the following contents:
-
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ElbfischV2x.png!
+Intrinsic functions are available with Elbfisch V2.x. Download latest version "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
 
 *That's all you need to know !*
