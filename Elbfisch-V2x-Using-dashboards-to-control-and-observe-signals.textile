@@ -108,6 +108,5 @@ All created dashboards can be displayed simultaneously and freely arranged on th
 
 **That's it !**
 
-
-
+"Home":https://github.com/mskgmbh/elbfisch/wiki
 
