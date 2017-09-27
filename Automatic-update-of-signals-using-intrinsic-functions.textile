@@ -11,7 +11,7 @@
 
 <pre><code>>java -version</code></pre>
 
-**Installation:**
+**If you want to install the latest version of Elbfisch:**
 
 1) Change to a working directory of your choice
 
