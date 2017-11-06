@@ -677,3 +677,5 @@ public class MainModule extends Module {
 </code></pre>
 
 The sources could be found at /usr/local/application/src
+
+**Let it swim !!!**
