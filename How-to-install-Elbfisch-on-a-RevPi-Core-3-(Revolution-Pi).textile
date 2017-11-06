@@ -31,7 +31,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
  A directory named /usr/local/application should show up now with the following contents:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RevPiAppDir.png!
-**Note:** The ./log should normally point to a ramdisk. If you are not familiar with linux you can make a directory inside the application directory for the first step.
+**Note:** The directory ./log should normally point to a ramdisk by a symbolic link. If you are not familiar with linux you can make a directory inside the application directory for the first step.
 
 <pre><code>root:/usr/local/application#mkdir ./log</code></pre>
 
