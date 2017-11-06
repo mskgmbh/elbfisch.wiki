@@ -46,7 +46,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 and look what you get on your console:
 
 <pre><code>
-111:49:32,992 [INFO:JPac] STARTING
+11:49:32,992 [INFO:JPac] STARTING
 11:49:33,002 [INFO:JPac] awaiting start up signal ...
 11:49:34,189 [INFO:main] startCycling requested
 11:49:34,191 [INFO:main] startCycling() acknowledged
