@@ -103,6 +103,9 @@ After a few seconds the Elbfisch dashboard launcher appears.
 
 **Let's take a closer look at our elbfisch application.**
 
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/SampleElbfischAppRevPi.png!
+
+
 It consists of 4 Elbfisch modules:
 
 * **MainModule** is the main module of this elbfisch application. It instantiates the following modules:
