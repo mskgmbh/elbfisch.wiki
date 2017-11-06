@@ -7,17 +7,21 @@ You can learn here:
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-1) Prepare your RevPi:
-* 
-* install a Java 1.7 using
+**Prerequisites:**
+- RevPi Core 
+- RevPi DIO (if present)
+- RevPi AIO (if present)
 
-<pre><code>root@raspberrypi:/apt-get install oracle-java7-jdk</code></pre>
+1) Prepare your RevPi:
+*  Configure the AIO using the PiCtory application as shown in Fig.1.1 (DIO can be used using factory settings
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png!
+Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 2) change directory to /usr/local
 
 <pre><code>root@raspberrypi:/#cd /usr/local</code></pre>
 
-3) Download the tarball "RaspberryPiSample.tar":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/RaspberryPiSample.tar
+3) Download the tarball "ElbfischV2.2RevPiSample.tar":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/RaspberryPiSample.tar
 
 4) extract the tarball 
 
@@ -27,67 +31,55 @@ You can learn here:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png!
 
-5) change directory to /usr/local/application
-
-<pre><code>root@raspberrypi:/usr/local#cd ./application</code></pre>
-
-6) shortcircuit pin's 4 and 5 of your Raspberry Pi.
+5) shortcircuit O_1 and I_1 of the DIO and OutputValue_1 and InputValue_1 of the AIO.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RaspPi.jpg!
 
+6) cd to the application directory 
+
+<pre><code>root@raspberrypi:cd /usr/local/application</code></pre> 
+
 7) start the the shell script 
 
-<pre><code>root@raspberrypi:/usr/local/application# ./applicationloop.sh</code></pre> 
+<pre><code>root@raspberrypi:/usr/local/application# ./startApplication.sh</code></pre> 
 
 and look what you get on your console:
 
 <pre><code>
-16:51:03,898 [INFO:JPac] STARTING
-16:51:03,921 [INFO:JPac] awaiting start up signal ...
-16:51:04,899 [INFO:main] startCycling requested
-16:51:04,908 [INFO:main] startCycling() acknowledged
-16:51:04,930 [INFO:JPac] starting up org.jpac.vioss.raspi.gpio.IOHandler(raspigpio:)
-16:51:04,984 [INFO:JPac] running in LazyBound mode ...
-16:51:05,019 [INFO:MainModule.ReadbackPinModule] started ...
-16:51:05,042 [INFO:MainModule.TogglePinModule] started ...
-16:51:05,092 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:06,095 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:07,100 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:08,103 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:09,108 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:10,113 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:11,118 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:12,122 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:13,127 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:14,031 [INFO:MainModule.TogglePinModule] delaying toggle ...
-16:51:14,133 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:16,143 [INFO:MainModule.ReadbackPinModule] !!!!!!!!!!!!!! toggle time exceeded !!!!!!!!!!!!!!!!!!!!!
-16:51:16,146 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:17,146 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:18,149 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:19,152 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:20,157 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
-16:51:21,161 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = false)
-16:51:22,165 [INFO:MainModule.ReadbackPinModule] pin #5: LogicalInput(MainModule.ReadbackPinModule.RaspiInputPin05 = true)
+111:49:32,992 [INFO:JPac] STARTING
+11:49:33,002 [INFO:JPac] awaiting start up signal ...
+11:49:34,189 [INFO:main] startCycling requested
+11:49:34,191 [INFO:main] startCycling() acknowledged
+11:49:34,203 [INFO:JPac] console service started
+11:49:34,209 [INFO:JPac] starting up org.jpac.vioss.revpi.IOHandler(revpi://localhost)
+11:49:34,210 [INFO:JPac] running in LazyBound mode ...
+11:49:34,217 [INFO:Main.SineWaveModule] started
+11:49:34,219 [INFO:Main.TriggerModule] started
+11:49:34,220 [INFO:Main.LedTestModule] started
+>>> Info: failed to open display. Start application from graphical desktop to show Elbfisch dashboards
+>>> Info: Elbfisch application started headless ...
 </code></pre>
 
-If you get something like shown above: Congratulation, your raspberry application works.
+If you get something like shown above: Congratulation, your RevPi application works.
+If you have scope available you can measure a sine wave (+/- 10V) von OutputValue_1 (AIO) and a toggling digital output signal at O_1 of the DIO.
 
-You can stop it by pressing CTRL-C:
+You can stop the application by pressing CTRL-C:
 
 <pre><code>
-^C16:51:22,949 [INFO:ShutdownHook] shutdown requested. Informing jPac ...
-16:51:22,967 [INFO:JPac] storing histogramm informationen to ./data/histogramm.csv
-16:51:22,989 [INFO:JPac] shutting down modules ...
-16:51:22,996 [ERROR:MainModule.ReadbackPinModule] shutting down ... 
-16:51:23,002 [INFO:JPac] ... shutting down modules done
-16:51:23,005 [INFO:JPac] shutting down ...org.jpac.vioss.raspi.gpio.IOHandler(raspigpio:)
-16:51:23,010 [INFO:JPac] cycle mode               : LazyBound
-16:51:23,014 [INFO:JPac] cycle time               : 100000000 ns
-16:51:23,017 [INFO:JPac] min remaining cycle time : 89637242 ns (89%)
-16:51:23,019 [INFO:JPac] max remaining cycle time : 99249017 ns (99%)
-16:51:23,022 [INFO:JPac] SHUTDOWN COMPLETE
-16:51:23,110 [INFO:ShutdownHook] shutdown complete
+11:50:45,999 [INFO:ShutdownHook] shutdown requested. Informing jPac ...
+11:50:46,009 [INFO:Main] finished
+11:50:46,011 [INFO:Main.LedTestModule] finished
+11:50:46,057 [INFO:Main.TriggerModule] finished
+11:50:46,059 [INFO:Main.SineWaveModule] finished
+11:50:46,067 [INFO:JPac] stopping console service ...
+11:50:50,399 [INFO:JPac] console service stopped
+11:50:50,401 [INFO:JPac] shutting down org.jpac.vioss.revpi.IOHandler(revpi://localhost) ...
+11:50:50,405 [INFO:JPac] cycle mode                : LazyBound
+11:50:50,406 [INFO:JPac] cycle time                : 10000000 ns
+11:50:50,407 [INFO:JPac] min remaining cycle time  : 0 ns (0%)
+11:50:50,407 [INFO:JPac] max remaining cycle time  : 9759847 ns (97%)
+11:50:50,408 [INFO:JPac] number of cycles exceeded : 4 of 7119 (0%)
+11:50:50,409 [INFO:JPac] SHUTDOWN COMPLETE
 </code></pre>
 
 **Let's take a closer look at our s(a)imple elbfisch application.**
