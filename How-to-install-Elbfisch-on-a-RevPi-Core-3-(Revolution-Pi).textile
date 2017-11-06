@@ -235,7 +235,7 @@ public class SineWaveModule extends Module {
 </code></pre>
 
 In it's constructor it instantiates a signal called "analogOut".
-It is addressed assigned to "OutputValue_1" by the uri "revpi://localhost/OutputValue_1", if the application is run on the RevPi and the AIO is present in the actual configuration.
+It is assigned to "OutputValue_1" by the uri "revpi://localhost/OutputValue_1", if the application is run on the RevPi and the AIO is present in the actual configuration.
 
 <pre><code>analogOut  = new IoSignedInteger(this, "AnalogOut", new URI("revpi://localhost/OutputValue_1"), IoDirection.OUTPUT);</code></pre>
 
