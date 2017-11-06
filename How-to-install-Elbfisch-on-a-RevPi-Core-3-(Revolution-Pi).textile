@@ -429,102 +429,128 @@ public class TriggerModule extends Module {
 ```
 </code></pre>
 
-The **LedControlModule** reads in the signal "Trigger" of the 
-
-In it's constructor it instantiates the LogicalInput instance named **pin5**:
-It is addressed by the uri "raspigpio:/5".
-
-<pre><code>pin5 = new LogicalInput(this, "RaspiInputPin05", new URI("raspigpio:/5"));</code></pre>
-
-The main activity is again done inside the work() method. It first wait's, until the vioss has
-read in the pin the first time
-
-<pre><code>pin5.becomesValid().await();</code></pre>
-
-and afterwards, in a loop, it wait's for pin#5 to toggle
-
-<pre><code>pin5.toggles().await(2 * sec);</code></pre>
-
-If the toggle does not occur within 2 second's a EventTimedoutException is thrown.
-
-As pin#4 and pin#5 are shortcircuited, every time the TogglePinModule changes the state of pin#4 the ReadBackPinModule is invoked by the above mentioned **toggles** event. 
-
-Try out, what happens, if you break the shortcircuit
-
-The **MainModule** in this application is trivial. It instantiates the two modules mentioned above and, in its work() method, it simply waits for an event, which can not ocurr (ImpossibleEvent()) 
-Have a brief look at it:
+The **LedControlModule** reads in the signal "Trigger" of the TriggerModule either over the RevPi input I_1 or directly over the ordinary Elbfisch signal and simply changes the colors of the led's of the RevPi Core.
 
 <pre><code>
 ```java
 /**
  * PROJECT   : Elbfisch - java process automation controller (jPac)
- * MODULE    : MainModule.java
+ * MODULE    : LedControlModule.java
  * VERSION   : -
  * DATE      : -
- * PURPOSE   : 
+ * PURPOSE   :
  * AUTHOR    : Bernd Schuster, MSK Gesellschaft fuer Automatisierung mbH, Schenefeld
  * REMARKS   : -
  * CHANGES   : CH#n <Kuerzel> <datum> <Beschreibung>
  *
- * This file is part of the jPac process automation controller.
- * jPac is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
+ * This file is part of the jPac process automation controller. jPac is free
+ * software: you can redistribute it and/or modify it under the terms of the GNU
+ * General Public License as published by the Free Software Foundation, either
+ * version 3 of the License, or (at your option) any later version.
  *
- * jPac is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
+ * jPac is distributed in the hope that it will be useful, but WITHOUT ANY
+ * WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+ * A PARTICULAR PURPOSE. See the GNU General Public License for more details.
  *
- * You should have received a copy of the GNU General Public License
- * along with the jPac If not, see <http://www.gnu.org/licenses/>.
+ * You should have received a copy of the GNU General Public License along with
+ * the jPac If not, see <http://www.gnu.org/licenses/>.
  */
-
-package raspberry;
+package com.msk.test;
 
 import java.net.URI;
-import java.net.URISyntaxException;
-import org.jpac.ImpossibleEvent;
 import org.jpac.InconsistencyException;
 import org.jpac.InputInterlockException;
+import org.jpac.Logical;
 import org.jpac.Module;
 import org.jpac.OutputInterlockException;
 import org.jpac.ProcessException;
-import org.jpac.SignalAlreadyExistsException;
-import org.jpac.WrongUseException;
-import org.jpac.vioss.modbus.LogicalInput;
-import org.jpac.vioss.modbus.LogicalOutput;
+import org.jpac.ShutdownRequestException;
+import org.jpac.SignalInvalidException;
+import org.jpac.SignedInteger;
+import org.jpac.plc.IoDirection;
+import org.jpac.vioss.revpi.IoLogical;
+import org.jpac.vioss.revpi.IoSignedInteger;
+import org.jpac.vioss.revpi.RevPi;
+
 
 /**
  *
- * @author berndschuster
+ * @author stefannouza
  */
-public class MainModule extends Module{
+public class LedControlModule extends Module {
 
-    public MainModule() throws SignalAlreadyExistsException, InconsistencyException, WrongUseException, URISyntaxException{
-        super(null,"MainModule");
+    SignedInteger revPiLed;
+    Logical       trigger;
+        
+    public LedControlModule(Module containingModule, boolean runningOnRevPi) {
+        super(containingModule, "LedControlModule");
+        try {
+            if (runningOnRevPi){
+                try {
+                    trigger = new IoLogical(this, "Trigger", new URI("revpi://localhost/I_1"), IoDirection.INPUT);
+                } catch (InconsistencyException exc) {
+                    Log.info("DIO module presumably not installed. Instantiate regular signal for 'Trigger'");
+                    trigger = new Logical(this, "Trigger");
+                }            
+                revPiLed    = new IoSignedInteger(this, "RevPiLED", new URI("revpi://localhost/RevPiLED"), IoDirection.OUTPUT);
+            } 
+            else{
+                trigger  = new Logical(this, "Trigger"); 
+                revPiLed = new SignedInteger(this, "RevPiLED");                
+            }
+        } catch (Exception exc) {
+            Log.error("Error:", exc);
+        }
     }
-    
+
     @Override
     protected void work() throws ProcessException {
-        new ImpossibleEvent().await();
+        int     led1Ctl      = 0;
+        int     led2Ctl      = 0;
+        boolean triggerValid = false;
+        boolean done         = false;
+        try{
+            Log.info("started");
+            do{
+                trigger.becomesValid().await();
+                triggerValid = true;
+                do{
+                    try{
+                        trigger.becomes(true).await();//wait for positive edge of trigger
+                        led1Ctl = RevPi.CoreV12.LedA1Green.value;
+                        led2Ctl = RevPi.CoreV12.LedA2Orange.value;
+                        revPiLed.set(led1Ctl + led2Ctl);
+                        trigger.becomes(true).await();//wait for positive edge of trigger
+                        led1Ctl = RevPi.CoreV12.LedA1Orange.value;
+                        led2Ctl = RevPi.CoreV12.LedA2Red.value;
+                        revPiLed.set(led1Ctl + led2Ctl);
+                        trigger.becomes(true).await();//wait for positive edge of trigger
+                        led1Ctl = RevPi.CoreV12.LedA1Red.value;
+                        led2Ctl = RevPi.CoreV12.LedA2Off.value;
+                        revPiLed.set(led1Ctl + led2Ctl);
+                        trigger.becomes(true).await();//wait for positive edge of trigger
+                    }
+                    catch(ShutdownRequestException exc){
+                        done = true;
+                    }
+                    catch(SignalInvalidException exc){
+                        Log.error("Error", exc);
+                        triggerValid = false;
+                    }
+                }
+                while(!done && triggerValid);
+            }
+            while(!done);
+        }
+        finally{
+            Log.info("finished");
+        }
+    }
+    
+    public Logical getTrigger(){
+        return trigger;
     }
 
-    @Override
-    public void start(){
-        try{
-            //invoke my containing modules
-            new TogglePinModule(this,"TogglePinModule").start();
-            new ReadBackPinModule(this,"ReadbackPinModule").start();
-            //then start myself
-            super.start();
-        }
-        catch(Exception exc){
-            Log.error("Error: ", exc);
-        }
-        
-    }
     @Override
     protected void preCheckInterlocks() throws InputInterlockException {
     }
@@ -536,65 +562,6 @@ public class MainModule extends Module{
     @Override
     protected void inEveryCycleDo() throws ProcessException {
         throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
-    }
-}
-```
-</code></pre>
-
-The **Sample** class serves as the main program by simply instantiating the MainModule and starting it:
-
-
-<pre><code>
-```java
-/**
- * PROJECT   : Elbfisch - java process automation controller (jPac)
- * MODULE    : Sample.java
- * VERSION   : -
- * DATE      : -
- * PURPOSE   : 
- * AUTHOR    : Bernd Schuster, MSK Gesellschaft fuer Automatisierung mbH, Schenefeld
- * REMARKS   : -
- * CHANGES   : CH#n <Kuerzel> <datum> <Beschreibung>
- *
- * This file is part of the jPac process automation controller.
- * jPac is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * jPac is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with the jPac If not, see <http://www.gnu.org/licenses/>.
- */
-
-package raspberry;
-
-import org.jpac.Module;
-
-/**
- *
- * @author berndschuster
- */
-public class Sample {
-
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String[] args){
-       boolean handles = false;
-       try{
-            Module mod      = new MainModule();
-            mod.start();
-            Thread.sleep(2000);
-            while(mod.isAlive()){Thread.sleep(100);};     
-       }
-       catch(Exception exc){
-           exc.printStackTrace();
-       }
     }
 }
 ```
