@@ -22,7 +22,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 <pre><code>#cd /usr/local</code></pre>
 
-3) Download the tarball "ElbfischV2.1RevPi.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/ElbfischV2.1RevPi.tgz
+3) Download the tarball "ElbfischV2.1RevPi.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads
 
 4) extract the tarball 
 
