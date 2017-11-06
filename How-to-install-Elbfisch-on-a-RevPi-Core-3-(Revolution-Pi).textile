@@ -244,7 +244,8 @@ The main activity is done inside the work() method. It cyclically computes a sin
 After waiting for 2 cycles the next value is put out.
 
 
-The module **TriggerModule** reads in the analog sine wave by use of the elbfisch signal "analogIn", which is instantiated in the constructor. If application is run on a RevPi and the AIO is present, the signal is instantiated as an IO signal by
+
+The module **TriggerModule** reads in the analog sine wave by use of the elbfisch signal "analogIn", which is instantiated in the constructor. If the application is run on a RevPi and the AIO is present, the signal is instantiated as an IO signal by
 
 <pre><code>analogIn = new IoSignedInteger(this, "AnalogIn", new URI("revpi://localhost/InputValue_1"), IoDirection.INPUT);</code></pre>
 
