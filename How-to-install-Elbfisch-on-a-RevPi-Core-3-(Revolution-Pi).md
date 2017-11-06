@@ -7,8 +7,8 @@ You can learn here:
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-1) Prepare your Raspberry Pi:
-* install Raspbian (Debian Wheezy) ("get it here":http://www.raspberrypi.org/downloads/)
+1) Prepare your RevPi:
+* 
 * install a Java 1.7 using
 
 <pre><code>root@raspberrypi:/apt-get install oracle-java7-jdk</code></pre>
