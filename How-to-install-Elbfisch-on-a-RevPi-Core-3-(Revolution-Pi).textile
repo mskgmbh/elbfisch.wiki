@@ -680,4 +680,4 @@ The sources could be found at /usr/local/application/src
 
 **Let it swim !!!**
 
-"home":http://www.elbfisch.org/docs/ElbfischLecture.pdf
+"home":https://github.com/mskgmbh/elbfisch/wiki
