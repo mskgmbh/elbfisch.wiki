@@ -240,13 +240,24 @@ The main activity is done inside the work() method. It cyclically computes a sin
 After waiting for 2 cycles the next value is put out.
 
 
-The module **TriggerModule** reads in the analog sine wave by use of the elbfisch signal "analogIn", which is instantiated in the constructor. If the AIO is present, the signal is instantiated as an IO signal by
+The module **TriggerModule** reads in the analog sine wave by use of the elbfisch signal "analogIn", which is instantiated in the constructor. If application is run on a RevPi and the AIO is present, the signal is instantiated as an IO signal by
 
-<pre><code>```java analogIn = new IoSignedInteger(this, "AnalogIn", new URI("revpi://localhost/InputValue_1"), IoDirection.INPUT);```</code></pre>
+<pre><code>analogIn = new IoSignedInteger(this, "AnalogIn", new URI("revpi://localhost/InputValue_1"), IoDirection.INPUT);</code></pre>
 
 If the instantiation fails it is assumed that the AIO is not present and a ordinary elbfisch signal is instantiated instead:
 
-<pre><code>```java analogIn = new SignedInteger(this, "AnalogIn");```</code></pre>
+<pre><code>analogIn = new SignedInteger(this, "AnalogIn");</code></pre>
+
+In the same way the output signal "Trigger" is instantiated. If the DIO is present it is assigned to "O_1".
+
+While running the TriggerModule checks the value of the sine wave. If the value exceeds or falls below a certain threshold the trigger signal is set. Otherwise it is reset.
+
+Take a look at the lines 
+<pre><code>analogIn.exceeds(ANALOGTHRESHOLD).await();</code></pre>
+and
+<pre><code>analogIn.fallsBelow(ANALOGTHRESHOLD).await();</code></pre>
+
+where the module explicitly waits for a certain event to occur (exceeds, fallsBelow)
 
 <pre><code>
 ```java
@@ -417,6 +428,8 @@ public class TriggerModule extends Module {
 }
 ```
 </code></pre>
+
+The **LedControlModule** reads in the signal "Trigger" of the 
 
 In it's constructor it instantiates the LogicalInput instance named **pin5**:
 It is addressed by the uri "raspigpio:/5".
