@@ -106,7 +106,7 @@ It consists of 4 Elbfisch modules:
 * **SineWaveModule** generates a sine wave signal and puts it out to "OutputValue_1" of the AIO if present.
 * **TriggerModule** takes the sine wave signal as input and generates a trigger signal whenever the value of the sine wave exceeds or falls below a certain threshold and puts it out to "O_1" of the DIO if present.
 
-Let's begin with the elbfisch module **SineWaveModule**.
+In the following you can find the source code of the elbfisch module **SineWaveModule**.
 
 <pre><code>
 ```java
@@ -240,7 +240,13 @@ The main activity is done inside the work() method. It cyclically computes a sin
 After waiting for 2 cycles the next value is put out.
 
 
-The module **TriggerModule** simply waits for  to toggle and log's this event.
+The module **TriggerModule** reads in the analog sine wave by use of the elbfisch signal "analogIn", which is instantiated in the constructor. If the AIO is present, the signal is instantiated as an IO signal by
+
+<pre><code>```java analogIn = new IoSignedInteger(this, "AnalogIn", new URI("revpi://localhost/InputValue_1"), IoDirection.INPUT);```</code></pre>
+
+If the instantiation fails it is assumed that the AIO is not present and a ordinary elbfisch signal is instantiated instead:
+
+<pre><code>```java analogIn = new SignedInteger(this, "AnalogIn");```</code></pre>
 
 <pre><code>
 ```java
