@@ -1,6 +1,6 @@
 You can learn here:
-* how to install an elbfisch runtime environment on a raspberry pi
-* how the gpio of the raspberry can be accessed using elbfisch vioss (versatile input/output subsystem)
+* how to install an elbfisch runtime environment on a RevPi
+* how the I/O of the RevPi can be accessed using elbfisch vioss (versatile input/output subsystem)
 * how elbfisch modules can synchronize on process events.
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
@@ -20,7 +20,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 2) change directory to /usr/local
 
-<pre><code>root@raspberrypi:/#cd /usr/local</code></pre>
+<pre><code>root:/#cd /usr/local</code></pre>
 
 3) Download the tarball "ElbfischV2.2RevPiSample.tar":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads/RaspberryPiSample.tar
 
@@ -41,11 +41,11 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 6) cd to the application directory 
 
-<pre><code>root@raspberrypi:cd /usr/local/application</code></pre> 
+<pre><code>root:cd /usr/local/application</code></pre> 
 
 7) start the the shell script 
 
-<pre><code>root@raspberrypi:/usr/local/application# ./startApplication.sh</code></pre> 
+<pre><code>root:/usr/local/application# ./startApplication.sh</code></pre> 
 
 and look what you get on your console:
 
