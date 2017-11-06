@@ -99,7 +99,7 @@ After a few seconds the Elbfisch dashboard launcher appears.
 - Press "launch selected"
 - The dashboard showing all relevant signals of this first application appears
 
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/PixelDesktop.jpg!
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Pixel.png!
 
 **Let's take a closer look at our elbfisch application.**
 
