@@ -35,7 +35,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 <pre><code>/usr/local/application#mkdir ./log</code></pre>
 
-5) shortcircuit O_1 and I_1 of the DIO and OutputValue_1 and InputValue_1 of the AIO.
+5) shortcircuit O_1 and I_1 of the DIO and OutputValue_1 and InputValue_1 of the AIO (do not forget the corresponding 0V pins (AIO)).
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RevPi.jpg!
 
