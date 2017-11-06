@@ -61,7 +61,9 @@ and look what you get on your console:
 </code></pre>
 
 If you get something like shown above: Congratulation, your RevPi application works.
-If you have scope available you can measure a sine wave (+/- 10V) von OutputValue_1 (AIO) and a toggling digital output signal at O_1 of the DIO.
+If you have a scope available you can measure a sine wave (+/- 10V) von OutputValue_1 (AIO) and a toggling digital output signal at O_1 of the DIO.
+
+The last two lines of the log output starting with ">>>" can be ignored at this point. The will not appear, if the application is started via the graphical desktop (Pixel)
 
 You can stop the application by pressing CTRL-C:
 
@@ -81,6 +83,17 @@ You can stop the application by pressing CTRL-C:
 11:50:50,408 [INFO:JPac] number of cycles exceeded : 4 of 7119 (0%)
 11:50:50,409 [INFO:JPac] SHUTDOWN COMPLETE
 </code></pre>
+
+8) Alternatively you can start the application via Pixel.
+- Login as root
+- Open a terminal. 
+- Inside the terminal change to /usr/local/application as shown above
+- start the application by use of ./startApplication.sh as shown above
+
+After a few seconds the Elbfisch dashboard launcher appears.
+- Select dashboard "all"
+- Press "launch selected"
+- The dashboard showing all relevant signals of this first application appears
 
 **Let's take a closer look at our s(a)imple elbfisch application.**
 
