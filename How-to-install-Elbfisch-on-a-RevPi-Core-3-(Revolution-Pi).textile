@@ -67,6 +67,8 @@ and look what you get on your console:
 If you get something like shown above: Congratulation, your RevPi application works.
 If you have a scope available you can measure a sine wave (+/- 10V) on "OutputValue_1" (AIO) and a toggling digital output signal at "O_1" of the DIO.
 
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ScopeRevPi.jpg!
+
 The last two lines of the log output starting with ">>>" can be ignored at this point. They will not appear, if the application is started via the graphical desktop (Pixel)
 
 You can stop the application by pressing CTRL-C:
