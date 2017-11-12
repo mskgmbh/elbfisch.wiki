@@ -14,35 +14,17 @@ The example below shows a module called "IntrinsicFunctionModule" which receives
 The signal "Velocity" is instantiated in the constructor of IntrinsicFunctionModule as follows:
 
 <pre><code>
-```java
 velocity      = new Decimal(this,"Velocity", () -> computeVelocity());
-```
-    public double computeVelocity() throws SignalInvalidException{
-        long   actualNanoTime;
-        double deltaTime;
-        double deltaPosition;
-        actualNanoTime = System.nanoTime();
-        deltaTime      = ((double)(actualNanoTime - lastNanoTime))/(double)sec;
-        lastNanoTime   = actualNanoTime;
-        if (!position.isValid()){
-            //velocity is invalid since the position gets valid ...
-            lastPosition = null;
-            throw new SignalInvalidException(position.getQualifiedIdentifier());
-        }
-        if (lastPosition == null){
-            //Initialize lastPosition on first cycle "position" gets valid
-            lastPosition = position.get();
-            //but the velocity can't be computed in this state either
-            throw new SignalInvalidException(position.getQualifiedIdentifier());            
-        }
-        //position is valid and lastPosition is initialized
-        deltaPosition = position.get() - lastPosition;
-        lastPosition = position.get();
-        return deltaPosition/deltaTime;
-    }
-```
 </code></pre>
 
+Check the code of the IntrinsicFunctionModule below for details of computeVelocity().
+- The signal changes its state to invalid whenever the computation of its intrinsic functions fails (throws an exception).
+
+- If the module invalidate()'s the signal its intrinsic function is dropped and cannot be reactivated.
+
+- Signals driven by an intrinsic functions cannot be connect()'ed as target.
+
+- Computation of intrinsic functions is automatically stopped when the containing module is terminated (returns from work()).
 
 **Module "MovementSimulationModule":**
 
@@ -145,8 +127,6 @@ public class MovementSimulationModule extends Module{
     }
 
 }
-
-
 ```
 </code></pre>
 
