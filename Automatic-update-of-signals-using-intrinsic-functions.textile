@@ -1,3 +1,5 @@
+"home":https://github.com/mskgmbh/elbfisch/wiki
+
 **You can learn here:**
 * how to use intrinsic functions to automatically update signals from cycle to cycle
 
@@ -270,3 +272,5 @@ public class MovementSimulationModule extends Module{
 </code></pre>
 
 *That's all you need to know !*
+
+"home":https://github.com/mskgmbh/elbfisch/wiki
