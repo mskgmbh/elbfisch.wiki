@@ -14,9 +14,7 @@ The example below shows a module called "IntrinsicFunctionModule" which receives
 The signal "Velocity"
 
 <pre><code>
-```java
-velocity      = new Decimal(this,"Velocity", () -> computeVelocity());
-```
+```java velocity      = new Decimal(this,"Velocity", () -> computeVelocity());```
 </code></pre>
 
 **Module "MovementSimulationModule":**
