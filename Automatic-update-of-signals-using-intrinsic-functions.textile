@@ -7,61 +7,110 @@
 
 Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide on how to install the latest version
 
+They are helpful to continously update the value of signals during the life time of an elbfisch module. This mechanism frees the programmer from dealing with the calculation of signals in every state a certain module runs through.
+
+The example below shows a module which receives the actual position of an axis, for instance from a rotary encoder (simulated by a module called "MovementSimulationModule"), and continously calculates the actual velocity of a body driven by the axis.
+
+**Module "MovementSimulationModule":**
+
  <pre><code>
 ```java
+/**
+ * PROJECT   : Elbfisch - java process automation controller (jPac)
+ * MODULE    : MovementSimulationModule.java
+ * VERSION   : -
+ * DATE      : -
+ * PURPOSE   : 
+ * AUTHOR    : Bernd Schuster, MSK Gesellschaft fuer Automatisierung mbH, Schenefeld
+ * REMARKS   : -
+ * CHANGES   : CH#n <Kuerzel> <datum> <Beschreibung>
+ *
+ * This file is part of the jPac process automation controller.
+ * jPac is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * jPac is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with the jPac If not, see <http://www.gnu.org/licenses/>.
+ */
 
-....
-public class TestModule extends Module{
-  
-    public TestModule(String name){
-        super(null, name);
+package org.elbfisch.elbfisch.samples;
 
-    }
-  
-    @Override
-    public void start(){
-        super.start();
-    }
+import org.jpac.Decimal;
+import org.jpac.InputInterlockException;
+import org.jpac.Module;
+import org.jpac.NextCycle;
+import org.jpac.OutputInterlockException;
+import org.jpac.PeriodOfTime;
+import org.jpac.ProcessException;
 
-    @Override
-    protected void work() throws ProcessException {
-        boolean done = false;
-        int         cycle = 0;
-        PeriodOfTime time = new PeriodOfTime(1000 * ms);
-        Log.info("started....");
+/**
+ *
+ * @author berndschuster
+ */
+public class MovementSimulationModule extends Module{
+
+    private Decimal position;
+    private double  rad;
+    
+    public MovementSimulationModule(Module containingModule, String identifier){
+        super(containingModule, identifier);
+        this.rad = 0.0;
+        
         try{
-            do{
-                Log.info("hello world: " + cycle++);
-                time.await();
-                done = cycle > 10;
-            }
-            while (!done);
+            position  = new Decimal(this,"Position",0.0);
         }
         catch(Exception exc){
             Log.error("Error: ", exc);
         }
-        catch(Error exc){
-            Log.error("Error: ", exc);
+    }
+    @Override
+    protected void work() throws ProcessException {
+        NextCycle    nextCycle = new NextCycle();
+        PeriodOfTime pot5sec   = new PeriodOfTime(5 * sec);
+        try{
+            do{
+                Log.info("started...");
+                for(int i = 0; i < 100; i++){
+                    position.set(Math.sin(rad += 0.1));
+                    nextCycle.await();
+                }
+                position.invalidate();
+                pot5sec.await();
+            } while(true);
+            
+        } finally{
+            Log.info("finished.");
         }
-        finally{
-            Log.info("ended ...");
-            shutdown(0);
-        }
+    }
+    
+    public Decimal getPosition(){
+        return this.position;
     }
 
     @Override
     protected void preCheckInterlocks() throws InputInterlockException {
+        //nothing to do here
     }
 
     @Override
     protected void postCheckInterlocks() throws OutputInterlockException {
+        //nothing to do here
     }
 
     @Override
     protected void inEveryCycleDo() throws ProcessException {
-        throw new UnsupportedOperationException("Not supported yet.");
-    }  
+        throw new UnsupportedOperationException("Not supported yet."); //To change body of generated methods, choose Tools | Templates.
+    }
+
 }
+
 
 ```
 </code></pre>
