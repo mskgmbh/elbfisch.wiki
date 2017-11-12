@@ -77,10 +77,12 @@ public class MovementSimulationModule extends Module{
         try{
             do{
                 Log.info("started...");
+                //generate a position signal for 100 cycles
                 for(int i = 0; i < 100; i++){
                     position.set(Math.sin(rad += 0.1));
                     nextCycle.await();
                 }
+                //simulate a sensor failure which longs for 5 sec.
                 position.invalidate();
                 pot5sec.await();
             } while(true);
