@@ -18,13 +18,13 @@ velocity      = new Decimal(this,"Velocity", () -> computeVelocity());
 </code></pre>
 
 Check the code of the IntrinsicFunctionModule below for details of computeVelocity().
-- The signal changes its state to invalid whenever the computation of its intrinsic functions fails (throws an exception).
+* The signal changes its state to invalid whenever the computation of its intrinsic functions fails (throws an exception).
 
-- If the module invalidate()'s the signal its intrinsic function is dropped and cannot be reactivated.
+* If the module invalidate()'s the signal its intrinsic function is dropped and cannot be reactivated.
 
-- Signals driven by an intrinsic functions cannot be connect()'ed as target.
+* Signals driven by an intrinsic functions cannot be connect()'ed as target.
 
-- Computation of intrinsic functions is automatically stopped when the containing module is terminated (returns from work()).
+* Computation of intrinsic functions is automatically stopped when the containing module is terminated (returns from work()).
 
 **Module "MovementSimulationModule":**
 
