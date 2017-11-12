@@ -11,11 +11,38 @@ They are helpful to continously update the value of signals during the life time
 
 The example below shows a module called "IntrinsicFunctionModule" which receives the actual position of an axis, for instance from a rotary encoder (simulated by a module called "MovementSimulationModule"), and continously calculates the actual velocity (signal Velocity) of a body driven by the axis.
 
-The signal "Velocity"
+The signal "Velocity" is instantiated in the constructor of IntrinsicFunctionModule as follows:
 
 <pre><code>
+```java
 velocity      = new Decimal(this,"Velocity", () -> computeVelocity());
+```
+    public double computeVelocity() throws SignalInvalidException{
+        long   actualNanoTime;
+        double deltaTime;
+        double deltaPosition;
+        actualNanoTime = System.nanoTime();
+        deltaTime      = ((double)(actualNanoTime - lastNanoTime))/(double)sec;
+        lastNanoTime   = actualNanoTime;
+        if (!position.isValid()){
+            //velocity is invalid since the position gets valid ...
+            lastPosition = null;
+            throw new SignalInvalidException(position.getQualifiedIdentifier());
+        }
+        if (lastPosition == null){
+            //Initialize lastPosition on first cycle "position" gets valid
+            lastPosition = position.get();
+            //but the velocity can't be computed in this state either
+            throw new SignalInvalidException(position.getQualifiedIdentifier());            
+        }
+        //position is valid and lastPosition is initialized
+        deltaPosition = position.get() - lastPosition;
+        lastPosition = position.get();
+        return deltaPosition/deltaTime;
+    }
+```
 </code></pre>
+
 
 **Module "MovementSimulationModule":**
 
