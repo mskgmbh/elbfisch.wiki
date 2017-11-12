@@ -9,13 +9,11 @@ Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github
 
 They are helpful to continously update the value of signals during the life time of an elbfisch module. This mechanism frees the programmer from dealing with the calculation of signals in every state a certain module runs through.
 
-The example below shows a module called "IntrinsicFunctionModule" which receives the actual position of an axis, for instance from a rotary encoder (simulated by a module called "MovementSimulationModule"), and continously calculates the actual velocity (signal Velocity) of a body driven by the axis.
+The example below shows a module called "IntrinsicFunctionModule" which receives the actual position of an axis, for instance from a rotary encoder (in this example simulated by a module called "MovementSimulationModule"), and continously calculates the actual velocity (signal Velocity) of a body driven by the axis.
 
 The signal "Velocity" is instantiated in the constructor of IntrinsicFunctionModule as follows:
 
-<pre><code>
-velocity      = new Decimal(this,"Velocity", () -> computeVelocity());
-</code></pre>
+<pre><code>velocity      = new Decimal(this,"Velocity", () -> computeVelocity());</code></pre>
 
 Check the code of the IntrinsicFunctionModule below for details of computeVelocity().
 * The signal changes its state to invalid whenever the computation of its intrinsic functions fails (throws an exception).
