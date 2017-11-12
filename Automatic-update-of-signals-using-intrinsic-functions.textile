@@ -18,7 +18,7 @@ The signal "Velocity" is instantiated in the constructor of IntrinsicFunctionMod
 Check the code of the IntrinsicFunctionModule below for details of computeVelocity().
 * The signal changes its state to invalid whenever the computation of its intrinsic functions fails (throws an exception).
 
-* If the module invalidate()'s the signal its intrinsic function is dropped and cannot be reactivated.
+* If the module invalidates the signal explicitly by use of invalidate() its intrinsic function is dropped and cannot be reactivated.
 
 * Signals driven by an intrinsic functions cannot be connect()'ed as target.
 
