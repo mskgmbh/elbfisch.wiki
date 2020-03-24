@@ -20,7 +20,7 @@ We have 2 engineers and 2 programmers that can provide the following:
   1. Which parts of a ventilator are absolutely neccessary for specific use on COVID-19 patients
 
 ## What our goal is
-Ultimately we don't want to go into production but make the following availale to everyone:
+Ultimately we don't want to go into production but make the following availale freely to anyone:
 * Parts list
 * CAD files for 3D printing
 * Source code
@@ -30,7 +30,7 @@ Ultimately we don't want to go into production but make the following availale t
 
 ## What we have so far
 So far we have discussed basic priniples of the idea and found a simple solution where a ventilation bag is automatically operated using a motor or solenoid.
-
+![Sample ventilation bag](https://www.rescue-tec.de/images/product_images/info_images/799_0.jpg)
 
 ## What's next?
 We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
@@ -38,5 +38,3 @@ We are currently working on a schematic to outline the basic hardware components
 
 ## Please help
 This is a work in progress so if we missed anything, please let us know.
-
-
