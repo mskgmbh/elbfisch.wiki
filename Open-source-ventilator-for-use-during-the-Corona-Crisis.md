@@ -29,8 +29,7 @@ Ultimately we don't want to go into production but make the following availale f
 * User manual
 
 ## What we have so far
-So far we have discussed basic priniples of the idea and found a simple solution where a ventilation bag is automatically operated using a motor or solenoid.
-![Sample ventilation bag](https://www.rescue-tec.de/images/product_images/info_images/799_0.jpg)
+So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware konfiguration. We have also had first successes in networking with other players in this field.
 
 ## What's next?
 We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
