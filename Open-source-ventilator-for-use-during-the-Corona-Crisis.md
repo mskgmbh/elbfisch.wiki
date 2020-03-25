@@ -31,7 +31,7 @@ Ultimately we don't want to go into production but make the following availale f
 ## What we have so far
 So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware configuration. We have also had first successes in networking with other players in this field.
 * **Idea:** 3D print inner shells for ventilation bags with elastic filament and add outer lining by using heat shrink tubing
-* We are building a glossar of useful medical terminology to descrie the problem and our approach more precisely 
+* We are building a [glossar](https://github.com/mskgmbh/elbfisch/wiki/Glossar-for-Ventilation-project) of useful medical terminology to descrie the problem and our approach more precisely 
 
 ## What's next?
 We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
