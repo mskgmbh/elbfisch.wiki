@@ -30,11 +30,21 @@ Ultimately we don't want to go into production but make the following availale f
 
 ## What we have so far
 So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware configuration. We have also had first successes in networking with other players in this field.
-* **Idea:** 3D print inner shells for ventilation bags with elastic filament and add outer lining by using heat shrink tubing
+
+## Who is in on this
+* A team of product design students who have access to 3D printing systems and CAD modelling software.
+* A trained medical expert with many years of experience in the field.
+
+## Progress
+* **Idea 1:(partly rejected due to hygiene concerns)** 3D print inner shells for ventilation bags with elastic filament and add outer lining by using heat shrink tubing
+* **Idea 2:** Given that ventilation bags may be relatively easily available, a pressure chamber around the ventilation bag connected to the hospitals proprietary air pressure system could provide an easily controllable and linear pressure to the ventilation system. A prototype for this approach is being built in the coming days.
+
 * We are building a [glossar](https://github.com/mskgmbh/elbfisch/wiki/Glossar-for-Ventilation-project) of useful medical terminology to descrie the problem and our approach more precisely 
 
 ## What's next?
-We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
+(pending as of 27.03.2020) 
+* We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
+* We are building a prototype of the pressure chamber idea in the next few days
 
 
 ## Please help
