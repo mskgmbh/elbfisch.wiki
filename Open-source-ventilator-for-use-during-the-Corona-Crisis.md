@@ -28,8 +28,9 @@ Ultimately we don't want to go into production but make the following availale f
 * Assembly instructions
 * User manual
 
-## What we have so far
+## What we have so far (as of 29.03.2020)
 So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware configuration. We have also had first successes in networking with other players in this field.
+We are planning on having our first prototype of the mechanical system built by the end of next week.
 
 ## Who is in on this
 * A team of product design students who have access to 3D printing systems and CAD modelling software.
@@ -37,15 +38,22 @@ So far we have discussed basic priniples of the idea such as ventilation princip
 
 ## Progress
 * **Idea 1:(partly rejected due to hygiene concerns)** 3D print inner shells for ventilation bags with elastic filament and add outer lining by using heat shrink tubing
-* **Idea 2:** Given that ventilation bags may be relatively easily available, a pressure chamber around the ventilation bag connected to the hospitals proprietary air pressure system could provide an easily controllable and linear pressure to the ventilation system. A prototype for this approach is being built in the coming days.
+* **Idea 2:(committed)** Given that ventilation bags may be relatively easily available, a pressure chamber around the ventilation bag connected to the hospitals proprietary air pressure system could provide an easily controllable and linear pressure to the ventilation system. A prototype for this approach is being built in the coming days.
+* **Idea 3:(committed)** We are now also working on a "small" solution for NIV (CPAP) ventilation which will bypass the use of a ventilation bag as a whole. Such a device can be more easily produced and may be used for patients who can breathe themselves to some extent (please refer to "Regulatory Issues").
 
-* We are building a [glossar](https://github.com/mskgmbh/elbfisch/wiki/Glossar-for-Ventilation-project) of useful medical terminology to descrie the problem and our approach more precisely 
+* We are building a [glossar](https://github.com/mskgmbh/elbfisch/wiki/Glossar-for-Ventilation-project) of useful medical terminology to describe the problem and our approach more precisely
 
 ## What's next?
 (pending as of 27.03.2020) 
 * We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
 * We are building a prototype of the pressure chamber idea in the next few days
 
+## Regulatory issues
+We are aware of the UK's minimum requirements for building such a device (https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification).
+Our goal of course is to meet these specifications in the interest of the patients well-being. For our invasive, pressure controlled ventilator we are consulting medical experts in our development process and thus make sure, that a practitioner working with our device will find everything they need to treat the patient appropriately. Our NIV device will not meet these standards because of the differences in functionality, i.e. there will be no function to set the breathing frequency as the patient is setting it themselves. During further development and in our publication we will outline **every** diversion from the UK's specifications so the hospitals can judge themselves if the device may be put to use.
+However, we want to stress that we have 30 years of experience in programming of control software and have extensive expertise in developing fail-safe and self-monitoring software. Additionally we only use industry standard hardware with extremely high reliability. We will consult medical professionals and medical technicians to validate our device before publishing it as finished.
+
+By abiding to all of these points, we hope we can make a viable contribution to this world crisis and add to the stream of brilliant ideas to alleviate some of the strains put on medical systems around the world.
 
 ## Please help
 This is a work in progress so if we missed anything, please let us know.
