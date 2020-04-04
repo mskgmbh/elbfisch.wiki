@@ -28,7 +28,7 @@ Ultimately we don't want to go into production but make the following availale f
 * Assembly instructions
 * User manual
 
-## What we have so far (as of 29.03.2020)
+## What we have so far (as of 04.04.2020)
 So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware configuration. We have also had first successes in networking with other players in this field.
 We are planning on having our first prototype of the mechanical system built by the end of next week.
 [**And here it is, our first prototype**](https://youtu.be/wZgsiP-z9nk)
