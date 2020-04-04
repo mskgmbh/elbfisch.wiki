@@ -31,6 +31,7 @@ Ultimately we don't want to go into production but make the following availale f
 ## What we have so far (as of 29.03.2020)
 So far we have discussed basic priniples of the idea such as ventilation principles, software architecture, hardware configuration. We have also had first successes in networking with other players in this field.
 We are planning on having our first prototype of the mechanical system built by the end of next week.
+[**And here it is, our first prototype**](https://youtu.be/wZgsiP-z9nk)
 
 ## Who is in on this
 * A team of product design students who have access to 3D printing systems and CAD modelling software.
@@ -38,15 +39,15 @@ We are planning on having our first prototype of the mechanical system built by 
 
 ## Progress
 * **Idea 1:(partly rejected due to hygiene concerns)** 3D print inner shells for ventilation bags with elastic filament and add outer lining by using heat shrink tubing
-* **Idea 2:(committed)** Given that ventilation bags may be relatively easily available, a pressure chamber around the ventilation bag connected to the hospitals proprietary air pressure system could provide an easily controllable and linear pressure to the ventilation system. A prototype for this approach is being built in the coming days.
+* **Idea 2:(committed)** Given that ventilation bags may be relatively easily available, a pressure chamber around the ventilation bag connected to the hospitals proprietary air pressure system could provide an easily controllable and linear pressure to the ventilation system. A [prototype](https://youtu.be/wZgsiP-z9nk) for this approach  been built.
 * **Idea 3:(committed)** We are now also working on a "small" solution for NIV (CPAP) ventilation which will bypass the use of a ventilation bag as a whole. Such a device can be more easily produced and may be used for patients who can breathe themselves to some extent (please refer to "Regulatory Issues").
 
 * We are building a [glossar](https://github.com/mskgmbh/elbfisch/wiki/Glossar-for-Ventilation-project) of useful medical terminology to describe the problem and our approach more precisely
 
 ## What's next?
-(pending as of 27.03.2020) 
-* We are currently working on a schematic to outline the basic hardware components we will need. We will post it here as soon as possible.
-* We are building a prototype of the pressure chamber idea in the next few days
+(as of 04.04.2020) 
+* Having tested our first [prototype](https://youtu.be/wZgsiP-z9nk), we are now troubleshooting minor mechanical issues. We will build a bigger chamber that will provide enough room for the AMBU bag.
+* We are also introducing a second pressure sensor near the mask in order to find the relationship between the pressure in the chamber and the pressure at the mask. Also, a flow meter is being added to monitor the flow and change the pressure output accordingly.
 
 ## Regulatory issues
 We are aware of the UK's minimum requirements for building such a device (https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification).
