@@ -39,7 +39,7 @@ You can learn here:
 
 <pre><code>root@raspberrypi:/usr/local/application# ./applicationloop.sh</code></pre> 
 
-and look what you get on your console:
+and look what you get on your console :
 
 <pre><code>
 16:51:03,898 [INFO:JPac] STARTING
