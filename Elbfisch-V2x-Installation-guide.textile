@@ -1,4 +1,4 @@
-**You can learn here :**
+**You can learn here:**
 * how to install an elbfisch runtime environment on a machine (Windows, Linux, MacOSX)
 
 **HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
