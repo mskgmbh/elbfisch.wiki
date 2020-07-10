@@ -9,14 +9,15 @@
 
 **Prerequisites:**
 
-* java version "1.8.0_101" or later installed on the target machine. Check by
+* java version "1.8.0_101" or later installed on your development machine. Check by
 
 <pre><code>>java -version</code></pre>
 
-* Apache Maven 3.6.3 or later installed on the target machine. For installation of Maven check 
+* Apache Maven 3.6.3 or later installed on your development machine.
+For installation of Maven check 
 !https://maven.apache.org/install.html!
 
-**Installation:**
+**Steps:**
 
 1) 
 
