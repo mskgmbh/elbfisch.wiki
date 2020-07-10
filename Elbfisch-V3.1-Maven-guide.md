@@ -1,0 +1,40 @@
+* Elbfisch V3.1 is available via Maven repository now.
+
+**You can learn here:**
+* how to develop projects with elbfisch using Maven
+
+**HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
+
+**HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
+
+**Prerequisites:**
+
+* java version "1.8.0_101" or later installed on the target machine. Check by
+
+<pre><code>>java -version</code></pre>
+
+* Apache Maven 3.6.3 or later installed on the target machine. For installation of Maven check 
+!https://maven.apache.org/install.html!
+
+**Installation:**
+
+1) 
+
+2) 
+
+3) 
+
+
+
+
+
+
+
+
+
+*Here you are ! Elbfisch is ready to swim with maven.*
+
+Follow "diverse tutorials":https://github.com/mskgmbh/elbfisch/wiki concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
+
+"Home":https://github.com/mskgmbh/elbfisch/wiki
+
