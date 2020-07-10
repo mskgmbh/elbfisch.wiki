@@ -28,23 +28,13 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 
 ![Elbfisch's POM dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_POM_Dependencies.jpg)
  
-5. After saving the POM file you will see that maven has loaded and installed all necessary dependencies fro the central maven repository to your local machine:
+5. After saving the POM file you will see that maven has loaded and installed all necessary dependencies from the central maven repository to your local machine:
 
 ![Maven loaded dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Maven_loaded_dependencies.jpg)
 
-   
+***Here you are ! Elbfisch is ready to swim with maven.***
 
+Follow "[diverse tutorials](https://github.com/mskgmbh/elbfisch/wiki)" concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
 
-
-
-
-
-
-
-
-*Here you are ! Elbfisch is ready to swim with maven.*
-
-Follow "diverse tutorials":https://github.com/mskgmbh/elbfisch/wiki concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
-
-"Home":https://github.com/mskgmbh/elbfisch/wiki
+[Home](https://github.com/mskgmbh/elbfisch/wiki)
 
