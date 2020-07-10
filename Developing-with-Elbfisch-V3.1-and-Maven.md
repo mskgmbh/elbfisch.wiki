@@ -25,7 +25,8 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 <pre><code>mvn install:install-file -Dfile=<path-to-downloaded-jar-file> -DgroupId=naturalcli -DartifactId=naturalcli -Dversion=1.2.3 -Dpackaging=jar</code></pre>
 3. Create a new maven project in a Development-IDE of your choice
 4. Add these dependencies to your project's POM file:
-!https://github.com/mskgmbh/elbfisch/tree/gh-pages/images/Elbfisch_POM_Dependencies.jpg!
+
+!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_POM_Dependencies.png!
  
  
 
