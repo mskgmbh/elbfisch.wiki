@@ -3,9 +3,9 @@
 **You can learn here:**
 * how to develop projects with elbfisch using Maven
 
-**HINT:** A brief description of more elbfisch features you can find "here":http://www.elbfisch.org/docs/introduction.pdf
+**HINT:** A brief description of more elbfisch features you can find [here](http://www.elbfisch.org/docs/introduction.pdf)
 
-**HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
+**HINT:** A brief lecture you can find [here](http://www.elbfisch.org/docs/ElbfischLecture.pdf)
 
 **Prerequisites:**
 
@@ -14,12 +14,15 @@
 <pre><code>>java -version</code></pre>
 
 * Apache Maven 3.6.3 or later installed on your development machine.
-For installation of Maven check 
-!https://maven.apache.org/install.html!
+For installation of Maven check [here](https://maven.apache.org/install.html)
 
 **Steps:**
 
-1) 
+1. Be sure sure you have installed Maven fully and corrrectly on your machine
+2. Install third party dependency 'naturalcli' to your local aven repository:
+* Download naturalcli-1.2.3.jar from [Sourceforge repository](https://sourceforge.net/projects/naturalcli/files/Natural%20CLI%20for%20Java/1.2.3/) into a directory of your choice on your machine.
+* Install it to your local aven repository:
+<pre><code>mvn install:install-file -Dfile=<path-to-downloaded-jar-file> -DgroupId=naturalcli -DartifactId=naturalcli -Dversion=1.2.3 -Dpackaging=jar</code></pre>
 
 2) 
 
