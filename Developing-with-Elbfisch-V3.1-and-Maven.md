@@ -23,8 +23,9 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
     * Download naturalcli-1.2.3.jar from [Sourceforge repository](https://sourceforge.net/projects/naturalcli/files/Natural%20CLI%20for%20Java/1.2.3/) into a directory of your choice on your machine.
     * Install it to your local aven repository:
 <pre><code>mvn install:install-file -Dfile=<path-to-downloaded-jar-file> -DgroupId=naturalcli -DartifactId=naturalcli -Dversion=1.2.3 -Dpackaging=jar</code></pre>
-3. Create a new maven project in a Development-IDE of your choice
+3. Create a new maven project in a Development-IDE of your choice.
 4. Add these dependencies to your project's POM file:
+
 ![Elbfisch's POM dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_POM_Dependencies.png)
  
  
