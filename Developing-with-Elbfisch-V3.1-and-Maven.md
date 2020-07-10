@@ -26,7 +26,7 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 3. Create a new maven project in a Development-IDE of your choice.
 4. Add these dependencies to your project's POM file:
 
-![Elbfisch's POM dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_POM_Dependencies.png)
+![Elbfisch's POM dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_POM_Dependencies.jpg)
  
  
 
