@@ -30,7 +30,7 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
  
 5. After saving the POM file you will see that maven has loaded and installed all necessary dependencies fro the central maven repository to your local machine:
 
-![Maven loaded dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Elbfisch_loaded_dependencies.jpg)
+![Maven loaded dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Maven_loaded_dependencies.jpg)
 
    
 
