@@ -1,7 +1,7 @@
 * Elbfisch V3.1 is available via Maven repository now.
 
 **You can learn here:**
-* how to develop projects with elbfisch using Maven
+* how to develop projects with Elbfisch using Maven
 
 **HINT:** A brief description of more elbfisch features you can find [here](http://www.elbfisch.org/docs/introduction.pdf)
 
