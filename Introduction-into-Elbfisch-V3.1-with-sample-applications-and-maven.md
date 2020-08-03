@@ -39,8 +39,8 @@ Here is a list of examples  you can download from Github:
 The following steps to download the sample and build it, can be done with each listed sample, just change the github url.
 
 1. Go to Github (using one of the links above) and copy the Git repositories URL into clipboard.
-![Copy Github URL](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/add git repo 1.png)
-2. In Eclipse IDE go to **Window -> Show view -> Other... -> Git-Repositories** and the select **Clone a GIT Repository**
+![Copy Github URL](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Copy_UrlFromGit.png)
+2. Open Eclipse IDE and go to **_File -> Import..._**
 ![Copy Github URL](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/clone git repo 1.png)
 3. Create a new maven project in a Development-IDE of your choice.
 ![Copy Github URL](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Copy_UrlFromGithub.png)
