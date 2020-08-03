@@ -53,17 +53,28 @@ The following steps to download the sample and build it, can be done with each l
 
 4. Now insert the copied URI of the Github repository and click **_Next_**. You do not need to enter any authentication data
 ![Copy repository URI](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Insert_Git_URL2Eclipse.png)
-5. Now select the **master** branch and click **_Next_**
+5. Now select the **master** branch and click **_Next_**.
+
 ![Select branch](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Branch_Selection.jpg)
 
 6.Then enter the location where the project should be saved locally and click **_Next_**.
-![Enter local destination(https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Local_destination.jpg)
+
+![Enter local destination](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Local_destination.jpg)
+
 7.Set option **_Import as general project_** and click**_Next_**.
+
 ![Maven loaded dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Import_Wizard.jpg)
+
 8. Name the local Eclipse project and click **_Finish_**
+
 ![Name project](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Name.jpg)
-9 After finishing the import right-click the project and select 
-![Maven loaded dependency](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Convert_To_Maven.jpg)
+
+9 After finishing the import right-click the project and select **_Configure -> Convert to Maven
+
+![Convert to masven](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Convert_To_Maven.jpg)
+
+Maven will now load all the necessary dependencies. THis may take a little moment.
+After that you can build and execute the sample.
 
 ***Here you are ! Elbfisch sammple is ready to swim with maven.***
 
