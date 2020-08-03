@@ -69,11 +69,11 @@ The following steps to download the sample and build it, can be done with each l
 
 ![Name project](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Name.jpg)
 
-9 After finishing the import right-click the project and select **_Configure -> Convert to Maven´Project_**
+9 After finishing the import right-click the project and select **_Configure -> Convert to Maven Project_**
 
 ![Convert to maven](https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/Eclipse_Import_Select_Project_Convert_To_Maven.jpg)
 
-Maven will now load all the necessary dependencies. THis may take a little moment.
+Maven will now load all the necessary dependencies. This may take a little moment.
 After that you can build and execute the sample.
 
 ***Here you are ! Elbfisch sammple is ready to swim with maven.***
