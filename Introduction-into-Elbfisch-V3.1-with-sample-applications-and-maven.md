@@ -20,7 +20,7 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 
 **Steps:**
 
-1. There is just one third party dependency 'naturalcli' to be installed to your local maven repository as this can't be received fully automatically:
+* There is just one third party dependency 'naturalcli' to be installed to your local maven repository as this can't be received fully automatically:
     * Download naturalcli-1.2.3.jar from [Sourceforge repository](https://sourceforge.net/projects/naturalcli/files/Natural%20CLI%20for%20Java/1.2.3/) into a directory of your choice on your machine.
     * Install it to your local maven repository:
 <pre><code>mvn install:install-file -Dfile=<path-to-downloaded-jar-file> -DgroupId=naturalcli -DartifactId=naturalcli -Dversion=1.2.3 -Dpackaging=jar</code></pre>
@@ -29,6 +29,16 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 We have uploaded several sample projects to github. So you can download them from there and the rest will be done automatically by Maven.
 We will show you the download annd build process as it is done with Eclipse IDE. (There are ore descriptions on how to get a github project with other IDE's on the net, ,too).
 
+Here is a list of examples  you can download from Github:
+* 
+* 
+* 
+* 
+...
+
+The following steps to download the sample and build it, can be done with each listed sample, just change the github url.
+
+1. In Eclipse IDE go to **Window -> Show view -> Git-Repositories** and the select **Clone a GIT Repository**
 3. Create a new maven project in a Development-IDE of your choice.
 4. Add these dependencies to your project's POM file:
 
