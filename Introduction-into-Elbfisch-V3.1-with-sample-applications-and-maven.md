@@ -30,7 +30,7 @@ We have uploaded several sample projects to github. So you can download them fro
 We will show you the download annd build process as it is done with Eclipse IDE. (There are ore descriptions on how to get a github project with other IDE's on the net, ,too).
 
 Here is a list of examples  you can download from Github:
-* 
+* [A basic signal usage example project](https://github.com/mskgmbh/elbfisch.samples.signalsample)
 * 
 * 
 * 
