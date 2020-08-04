@@ -34,7 +34,6 @@ Here is a list of examples  you can download from Github:
 * 
 * 
 * 
-...
 
 The following steps to download the sample and build it, can be done with each listed sample, just change the github url.
 
