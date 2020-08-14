@@ -23,7 +23,7 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 * There is just one third party dependency 'naturalcli' to be installed to your local maven repository as this can't be received fully automatically:
     * Download naturalcli-1.2.3.jar from [Sourceforge repository](https://sourceforge.net/projects/naturalcli/files/Natural%20CLI%20for%20Java/1.2.3/) into a directory of your choice on your machine.
     * Install it to your local maven repository:
-<pre><code>mvn install:install-file -Dfile=_path-to-downloaded-jar-file_ -DgroupId=naturalcli -DartifactId=naturalcli -Dversion="1.2.3" -Dpackaging=jar</code></pre>
+<pre><code>mvn install:install-file -Dfile=_**path-to-downloaded-jar-file**_ -DgroupId=naturalcli -DartifactId=naturalcli -Dversion="1.2.3" -Dpackaging=jar</code></pre>
 
 
 We have uploaded several sample projects to github. So you can download them from there and the rest will be done automatically by Maven.
@@ -31,8 +31,8 @@ We will show you the download annd build process as it is done with Eclipse IDE.
 
 Here is a list of examples you can download from Github:
 * [A basic signal usage example project](https://github.com/mskgmbh/elbfisch.samples.signalsample)
-* [A sample project showing elbfisch usage on a raspberry pi](https://github.com/mskgbh/elbfisch.samples.raspi)
-* [A sample project showing elbfisch usage on a Revolution Pi](https://github.com/mskgbh/elbfisch.samples.revpi)
+* [A sample project showing elbfisch usage on a raspberry pi](https://github.com/mskgmbh/elbfisch.samples.raspi)
+* [A sample project showing elbfisch usage on a Revolution Pi](https://github.com/mskgmbh/elbfisch.samples.revpi)
 * [An OPC-UA server example project](https://github.com/mskgmbh/elbfisch.samples.opcua.server)
 * [An OPC-UA client example project](https://github.com/mskgmbh/elbfisch.samples.opcua.client)
 * [A server example project using elbfisch's own communication protocol (ef)](https://github.com/mskgmbh/elbfisch.samples.ef.server)
