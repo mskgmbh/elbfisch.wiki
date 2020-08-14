@@ -23,7 +23,7 @@ For installation of Maven check [here](https://maven.apache.org/install.html)
 * There is just one third party dependency 'naturalcli' to be installed to your local maven repository as this can't be received fully automatically:
     * Download naturalcli-1.2.3.jar from [Sourceforge repository](https://sourceforge.net/projects/naturalcli/files/Natural%20CLI%20for%20Java/1.2.3/) into a directory of your choice on your machine.
     * Install it to your local maven repository:
-<pre><code>mvn install:install-file -Dfile=_**path-to-downloaded-jar-file**_ -DgroupId=naturalcli -DartifactId=naturalcli -Dversion="1.2.3" -Dpackaging=jar</code></pre>
+<pre><code>mvn install:install-file -Dfile=path-to-downloaded-jar-file -DgroupId=naturalcli -DartifactId=naturalcli -Dversion="1.2.3" -Dpackaging=jar</code></pre>
 
 
 We have uploaded several sample projects to github. So you can download them from there and the rest will be done automatically by Maven.
