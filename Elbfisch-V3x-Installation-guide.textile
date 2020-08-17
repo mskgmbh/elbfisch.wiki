@@ -10,7 +10,7 @@
 **Installation:**
 
 1) Yo can get the necessary folder structure fpr installation fromm one of our provided sample applications.
-See "here":https://github.com/mskgmbh/elbfisch/wiki/Introduction-into-Elbfisch-V3.1-with-sample-applications-and-maven how to download and build a sample application.
+See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven how to download and build a sample application.
 
 2) After you have down the download and build you also got the basic file structure for the installation
 
