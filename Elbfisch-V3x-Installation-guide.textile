@@ -9,19 +9,26 @@
 
 **Installation:**
 
-1) Yo can get the necessary folder structure fpr installation fromm one of our provided sample applications.
+1) Yo can get the necessary folder structure for installation from one of our provided sample applications.
 See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven how to download and build a sample application.
 
-2) After you have down the download and build the sample application you also got the basic file structure for the installation: 
+2) After you have down the download and build the sample application you also got the basic file structure for the installation.
 
-3) extract the tarball 
+3) You can can now execute the sample from the IDE
 
-<pre><code>>tar -xzf ./ElbfischV2x.tgz</code></pre>
+4) If you want to get a standalone installation you can do the following:
 
- A directory named ElbfischV2x should show up with the following contents:
-
-
-!https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/ElbfischV2x.png!
+* Open a console window at the project's base directory
+* Execute the following Maven command <pre><code>mvn dependency:copy-dependencies</code></pre>
+* You will then find all necessary dependencies unter <pre><code>your-project-path/target/dependencies</code></pre>
+* Copy them all to the <pre><code>/lib</code></pre> directory
+* Copy the jar of the sample from the <pre><code>target</code></pre> directory too
+* Now copy the follow directories to a directory of you choice:
+** /cfg
+** /data
+** /lib
+** /log
+** /scripts
 
 
 *Here you are ! Elbfisch is ready to swim.*
