@@ -7,21 +7,12 @@
 
 * Elbfisch V3.1 and its further components are available via Maven repository now. So it it quite easy to install.
 
-**Prerequisites:**
-
-* java version "1.8.0_101" or later installed on the target machine. Check by
-
-<pre><code>>java -version</code></pre>
-* Apache Maven 3.6.3 or later installed on your development machine.
-For installation of Maven check [here](https://maven.apache.org/install.html)
-* A Development IDE of your choice which has possibility to use Github and Maven Build Management Tool 
-
 **Installation:**
 
 1) Yo can get the necessary folder structure fpr installation fromm one of our provided sample applications.
-See here how to download  and build a sample application.
+See "here":https://github.com/mskgmbh/elbfisch/wiki/Introduction-into-Elbfisch-V3.1-with-sample-applications-and-maven how to download and build a sample application.
 
-2) Download the tarball "ElbfischV2x.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads and place it inside your working directory
+2) After you have down the download and build you also got the basic file structure for the installation
 
 3) extract the tarball 
 
