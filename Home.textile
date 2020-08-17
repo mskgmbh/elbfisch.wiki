@@ -2,7 +2,7 @@
 
 "Home":https://github.com/mskgmbh/elbfisch/wiki
 "A brief lecture about Elbfisch":http://www.elbfisch.org/docs/ElbfischLecture.pdf
-"How to install Elbfisch on a target system":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide
+"How to install Elbfisch on a target system":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide
 "Accessing Elbfisch signals via OPC UA":https://github.com/mskgmbh/elbfisch/wiki/Accessing-signals-of-an-Elbfisch-application-using-OPC-UA
 "Using dashboards to control and observe Elbfisch signals":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Using-dashboards-to-control-and-observe-signals
 "Seven steps for running an elbfisch application on a Raspberry Pi":https://github.com/mskgmbh/elbfisch/wiki/4.-seven-steps-to-an-Raspberry-Pi-application
