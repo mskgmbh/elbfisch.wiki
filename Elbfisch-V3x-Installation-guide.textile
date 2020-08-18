@@ -28,7 +28,8 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 ** /data
 ** /lib
 ** /log
-** /scripts
+**/launch.bat or /launch.sh
+
 
 
 *Here you are !You can run your sample by executing _your_ditrectory/scripts/launch.bat_ or _your_ditrectory/scripts/launch.sh_ whether you are working on Windows or Linux based OS.*
