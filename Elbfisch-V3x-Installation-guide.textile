@@ -20,9 +20,9 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 
 * Open a console window at the project's base directory
 * Execute the following Maven command <pre><code>mvn dependency:copy-dependencies</code></pre>
-* You will then find all necessary dependencies unter <pre><code>your-project-path/target/dependencies</code></pre>
-* Copy them all to the <pre><code>/lib</code></pre> directory
-* Copy the jar of the sample from the <pre><code>target</code></pre> directory too
+* You will then find all necessary dependencies under *_your-project-path/target/dependencies_*
+* Copy them all to the *_/lib_*
+* Copy the jar of the sample from the *_target_*directory too
 * Now copy the follow directories to a directory of you choice:
 ** /cfg
 ** /data
