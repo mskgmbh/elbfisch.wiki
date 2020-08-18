@@ -32,7 +32,7 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 
 
 
-*Here you are !You can run your sample by executing _your_ditrectory/scripts/launch.bat_ or _your_ditrectory/scripts/launch.sh_ whether you are working on Windows or Linux based OS.*
+*Here you are !You can run your sample by executing _your_ditrectory/launch.bat_ or _your_ditrectory/launch.sh_ whether you are working on Windows or Linux based OS.*
 
 Follow "diverse tutorials":https://github.com/mskgmbh/elbfisch/wiki concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
 
