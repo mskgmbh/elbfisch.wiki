@@ -22,7 +22,7 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 * Execute the following Maven command <pre><code>mvn dependency:copy-dependencies</code></pre>
 * You will then find all necessary dependencies under *_your-project-path/target/dependencies_*
 * Copy them all to the *_/lib_*
-* Copy the jar of the sample from the *_target_*directory too
+* Copy the jar of the sample from the *_target_* directory too
 * Now copy the follow directories to a directory of you choice:
 ** /cfg
 ** /data
@@ -31,7 +31,7 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 ** /scripts
 
 
-*Here you are ! Elbfisch is ready to swim.*
+*Here you are !You can run your sample by executing *_your_ditrectory/scripts/launch.bat_* or *_your_ditrectory/scripts/launch.sh_* whether you are working on Windows or Linux based OS.*
 
 Follow "diverse tutorials":https://github.com/mskgmbh/elbfisch/wiki concerning Java FX, OPC UA, the Elbfisch console, the VIOSS (versatile IO sub system) used to interface Modbus/TCP, Siemens S7 12xx,15xx, Beckhoff ADS, OPC UA counterparts.
 
