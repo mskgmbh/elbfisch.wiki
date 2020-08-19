@@ -10,10 +10,9 @@
 
 1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven
 
-2) Get the [OPC-UA server sample project](https://github.com/mskgmbh/elbfisch.samples.opcua.server)
-3) change to directory ./ElbfischV2x/samples/opcuaserver and type
-
-<pre><code>>./launch.sh com.msk.test.ServerTester</code></pre>
+2) Get the "OPC-UA server example project":https://github.com/mskgmbh/elbfisch.samples.opcua.serve
+3) change to <our project's folder and execute the
+<pre><code>>./launch.bat</code></pre> o Windows OS or <pre><code>>./launch.sh</code></pre> otherwise.
 
 The dashboard launcher shows up. Select the "server" dashboard.
 
