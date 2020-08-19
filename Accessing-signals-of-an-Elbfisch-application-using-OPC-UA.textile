@@ -13,6 +13,7 @@
 3) change to your project's folder and execute the
 <pre><code>>./launch.bat or ./launch.sh</code></pre> depending on your system.
 
+
 The dashboard launcher shows up. Select the "server" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardServer.png!
