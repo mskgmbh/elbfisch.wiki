@@ -27,13 +27,11 @@ You can learn here:
 <pre><code>root@raspberrypi:/#cd /usr/local</code></pre>
 <pre><code>root@raspberrypi:/#mkdir application</code></pre>
 
-3) Download the "Raspberry Elbfisch example application":https://github.com/mskgmbh/elbfisch.samples.raspi from Github
+3) Download the "Raspberry Elbfisch example application":https://github.com/mskgmbh/elbfisch.samples.raspi from Github and compile it as shown "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide .
 
-4) extract the tarball 
+4) copy all except the <code>src</code> directory to the <code>application</code> folder  on your raspberry pi.
 
-<pre><code>root@raspberrypi:/usr/local# tar -xzf ./RaspberryPiSample.tar</code></pre>
-
- A directory named /usr/local/application should show up now with the following contents:
+ The directory named /usr/local/application should show up now with the following contents:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/AppDir.png!
 
@@ -47,7 +45,7 @@ You can learn here:
 
 7) start the the shell script 
 
-<pre><code>root@raspberrypi:/usr/local/application# ./applicationloop.sh</code></pre> 
+<pre><code>root@raspberrypi:/usr/local/application# ./launch.sh</code></pre> 
 
 and look what you get on your console :
 
