@@ -10,7 +10,8 @@
 
 1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven
 
-2) change to directory ./ElbfischV2x/samples/opcuaserver and type
+2) Get the [OPC-UA server sample project](https://github.com/mskgmbh/elbfisch.samples.opcua.server)
+3) change to directory ./ElbfischV2x/samples/opcuaserver and type
 
 <pre><code>>./launch.sh com.msk.test.ServerTester</code></pre>
 
