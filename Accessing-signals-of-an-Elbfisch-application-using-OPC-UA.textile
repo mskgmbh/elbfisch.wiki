@@ -19,9 +19,9 @@ The dashboard launcher shows up. Select the "server" dashboard.
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardServer.png!
 The server application is running.
 
-4) download and build the OPC-UA client example project, change to the client project's folder and execute
+4) download and build the "OPC-UA client example project":https://github.com/mskgmbh/elbfisch.samples.opcua.client, change to the client project's folder and execute
 
-<pre><code>>./launch.sh or ./lauch.sh</code></pre> depending on your system.
+<pre><code>./launch.bat or ./lauch.sh</code></pre> depending on your system.
 
 The dashboard launcher shows up. Select the "client" dashboard.
 
@@ -30,14 +30,14 @@ The client application is running and instantly starts to communicate with the s
 
 **How do server and client manage to exchange signals ?**
 
-Let's first have a look on the server. In this example it implements one Elbfisch module (./src/com/msk/test/ServerMain.java).
+Let's first have a look on the server. In this example it implements one Elbfisch module (./src/main/java/elbfisch/samples/opcua/server/ServerMain.java).
 ServerMain owns the following signals:
 
 ```java
    toggle      = new Logical(this,"toggle" ,false);
    lastCommand = new SignedInteger(this,"lastCommand");
-   analogValue = new Decimal(this,"analogValue");
-   comment     = new CharString(this,"comment");
+   analogValue = new Decimal(this,"analogValue", 0.0);
+   comment     = new CharString(this,"comment", "");
    handshake   = new Handshake(this, "handshake", null);
 ```
 which all can be accessed via OPC UA.
@@ -66,14 +66,14 @@ If you follow the example above, your Elbfisch application will offer its servic
 
 <pre><code>opc.tcp://localhost:12685/elbfisch/</code></pre>
 
-Now turn your attention to our small OPC UA client (./src/com/msk/test/ClientMain.java)
+Now turn your attention to our small OPC UA client (./src/main/java/elbfisch/samples/opcua/client/ClientMain.java)
 It implements the following signals, which all refer to an external server defined by the given URI 
 ```java
-            toggle      = new IoLogical(this, "toggle", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.toggle"), IoDirection.INPUT, 10.0, null, 2, false);
-            lastCommand = new IoSignedInteger(this, "lastCommand", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.lastCommand"), IoDirection.INPUT, 10.0, null, 2, false);
-            handshake   = new Handshake(this, "handshake", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.handshake"), 10.0, null, 2, false);
-            comment     = new IoCharString(this, "comment", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.comment"), IoDirection.INPUT, 10.0, null, 2, false);
-            analogValue = new IoDecimal(this, "analogValue", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.analogValue"), IoDirection.INPUT, 10.0, null, 2, false);
+            toggle      = new IoLogical(this, "toggle", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.toggle"), IoDirection.INPUT);
+            lastCommand = new IoSignedInteger(this, "lastCommand", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.lastCommand"), IoDirection.INPUT;
+            handshake   = new Handshake(this, "handshake", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.handshake"));
+            comment     = new IoCharString(this, "comment", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.comment"), IoDirection.INPUT);
+            analogValue = new IoDecimal(this, "analogValue", new URI("opc.tcp://localhost:12685/elbfisch/2/Main.analogValue"), IoDirection.INPUT);
 ```
 These signals can internally be used as normal Elbfisch signals. The communication to the external server is transparent to your application code. The only thing you have to do is to place the following lines into the clients ./cfg/org.jpac.Configuration.xml.
 The tag opc.tcp tells the vioss (versatile input output subsystem) of the Elbfisch runtime system to use the given driver if it encounters IoSignals with URIs referencing the protocol "opc.tcp".
@@ -82,7 +82,11 @@ Other procotols, such as Beckhoffs ADS could be used in parallel.
 ```xml
 <org.jpac.vioss>
         <IOHandler>
-            <opc.tcp>org.jpac.vioss.opcua.IOHandler</opc.tcp> 
+            <opc.tcp>
+	        <class>org.jpac.vioss.opcua.IOHandler</class>
+            	<parameter comment="handler specific parameters">
+            	</parameter>
+	    </opc.tcp>
             ...
         </IOHandler>
 </org.jpac.vioss>
