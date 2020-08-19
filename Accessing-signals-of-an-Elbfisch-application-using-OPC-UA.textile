@@ -8,7 +8,7 @@
 
 **Using dashboards:**
 
-1) If not already done, "install Elbfisch V2x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide
+1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven
 
 2) change to directory ./ElbfischV2x/samples/opcuaserver and type
 
