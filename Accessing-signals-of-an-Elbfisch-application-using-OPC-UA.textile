@@ -8,8 +8,7 @@
 
 **Using dashboards:**
 
-1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven
-
+1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide
 2) Get the "OPC-UA server example project":https://github.com/mskgmbh/elbfisch.samples.opcua.server
 3) change to your project's folder and execute the
 <pre><code>>./launch.bat or ./launch.sh</code></pre> depending on your system.
