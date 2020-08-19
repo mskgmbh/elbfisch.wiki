@@ -9,7 +9,7 @@
 
 **Using dashboards:**
 
-1) If not already done, "install Elbfisch V2x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide
+1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide
 
 2) change to directory ./ElbfischV2x/samples/fx and type
 
