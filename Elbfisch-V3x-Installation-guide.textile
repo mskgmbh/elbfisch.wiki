@@ -28,7 +28,7 @@ See "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-
 ** /data
 ** /lib
 ** /log
-**/launch.bat or /launch.sh
+** /launch.bat or /launch.sh
 
 
 
