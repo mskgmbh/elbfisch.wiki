@@ -10,12 +10,12 @@ You can learn here:
 1) Prepare your Raspberry Pi:
 * install Raspbian (Debian Buster) ("get it here":http://www.raspberrypi.org/downloads/)
 * for installation of a Oracle Java 1.8  follow these instructions
-   - install softwaew-properties-common
+   1) install softwaew-properties-common
 <pre><code>sudo apt-get install software-properties-common</code></pre>
-When prompted to confirm the installation type, tye <code>y</code> for yes.
-* # To ensure we get the correct source line on Debian execute
+     When prompted to confirm the installation type, tye <code>y</code> for yes.
+   2) To ensure we get the correct source line on Debian execute
 <pre><code>sudo add-apt-repository "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main"</code></pre>
-*  Then we have to do a system update
+   3) Then we have to do a system update
 <pre><code>sudo apt-get update</code></pre>
 
 <pre><code>root@raspberrypi:/apt-get install oracle-java7-jdk</code></pre>
