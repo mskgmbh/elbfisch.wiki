@@ -8,8 +8,15 @@ You can learn here:
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
 1) Prepare your Raspberry Pi:
-* install Raspbian (Debian Wheezy) ("get it here":http://www.raspberrypi.org/downloads/)
-* install a Java 1.7 using
+* install Raspbian (Debian Buster) ("get it here":http://www.raspberrypi.org/downloads/)
+* for installation of a Oracle Java 1.8  follow these instructions
+* * install softwaew-properties-common
+<pre><code>sudo apt-get install software-properties-common</code></pre>
+When prompted to confirm the installation type, tye <code>y</code> for yes.
+* * To ensure we get the correct source line on Debian execute
+<pre><code>sudo add-apt-repository "deb http://ppa.launchpad.net/webupd8team/java/ubuntu xenial main"</code></pre>
+** Then do a system update
+<pre><code>sudo apt-get update</code></pre>
 
 <pre><code>root@raspberrypi:/apt-get install oracle-java7-jdk</code></pre>
 
