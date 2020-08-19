@@ -21,7 +21,7 @@ The server application is running.
 
 4) download and build the "OPC-UA client example project":https://github.com/mskgmbh/elbfisch.samples.opcua.client, change to the client project's folder and execute
 
-<pre><code>./launch.bat or ./lauch.sh</code></pre> depending on your system.
+<pre><code>./launch.bat or ./launch.sh</code></pre> depending on your system.
 
 The dashboard launcher shows up. Select the "client" dashboard.
 
