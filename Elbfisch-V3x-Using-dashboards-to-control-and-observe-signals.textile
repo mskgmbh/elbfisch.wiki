@@ -9,17 +9,17 @@
 
 **Using dashboards:**
 
-1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide
+1) If not already done, "install Elbfisch V3x":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide and download the "Signal Sample application":https://github.com/mskgmbh/elbfisch.samples.signalsample
 
-2) change to directory ./ElbfischV2x/samples/fx and type
+2) change to your project's directory and execute the DashboardLauncher script
 
-<pre><code>>./launch.sh org.jpac.fx.test.DashboardLauncherTester</code></pre>
+<pre><code>>./startDashboardLauncherTester.bat</code></pre>
 
 The dashboard launcher shows up:
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardLauncher.png!
 
-It displays a list of dashboards. In our case actually only one dashboard named "all" is available. Select it and press "launch selected".
+It displays a list of dashboards. In our case actually only two dashboard named "all" and "Main" are available. Select "all" and press "launch selected".
 
 Now the dashboard named "all" is displayed which shows a list of all signals available in our small Elbfisch application. 
 Press "connect" to attach it to the signals of the Elbfisch application which currently runs in the background.
