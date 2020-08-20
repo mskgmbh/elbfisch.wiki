@@ -7,7 +7,7 @@
 
 **HINT:** A brief lecture you can find "here":http://www.elbfisch.org/docs/ElbfischLecture.pdf
 
-Intrinsic functions are available with Elbfisch V2.x. Look "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V2x-Installation-guide on how to install the latest version
+Intrinsic functions are available since Elbfisch V2.x. Look "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide on how to install the latest version
 
 They are helpful to continously update the value of signals during the life time of an elbfisch module. This mechanism frees the programmer from dealing with the calculation of signals in every state a certain module runs through.
 
