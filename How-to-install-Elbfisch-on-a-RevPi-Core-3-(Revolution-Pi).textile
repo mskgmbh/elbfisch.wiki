@@ -29,7 +29,7 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
 
 3) Download and build the "RevPi example application":https://github.com/mskgmbh/elbfisch.samples.revpi from Gihub. You have a brief description "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven on how to do the download and build and also how to install Elbfisch "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide.
 
-4) after the build copy the follow directories to the <code>application</code< directory on your RevPi:
+4) after the build copy the follow directories to the <code>application</code> directory on your RevPi:
 ** /cfg
 ** /data
 ** /lib
