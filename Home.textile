@@ -8,3 +8,4 @@
 "Seven steps for running an elbfisch application on a Raspberry Pi":https://github.com/mskgmbh/elbfisch/wiki/4.-seven-steps-to-an-Raspberry-Pi-application
 "Seven steps for running an elbfisch application on a RevPi (Revolution Pi)":https://github.com/mskgmbh/elbfisch/wiki/How-to-install-Elbfisch-on-a-RevPi-Core-3-(Revolution-Pi)
 "Automatic update of signals using intrinsic functions":https://github.com/mskgmbh/elbfisch/wiki/Automatic-update-of-signals-using-intrinsic-functions
+"DEvelopment with Elbfisch V3.1 and Maven":https://github.com/mskgmbh/elbfisch/wiki/Development-with-Elbfisch-V3.1-and-Maven
