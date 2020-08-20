@@ -17,6 +17,7 @@
 The dashboard launcher shows up. Select the "server" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardServer.png!
+
 The server application is running.
 
 4) download and build the "OPC-UA client example project":https://github.com/mskgmbh/elbfisch.samples.opcua.client, change to the client project's folder and execute
@@ -26,6 +27,7 @@ The server application is running.
 The dashboard launcher shows up. Select the "client" dashboard.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/DashboardClient.png!
+
 The client application is running and instantly starts to communicate with the server as can be observed on the dashboards.
 
 **How do server and client manage to exchange signals ?**
