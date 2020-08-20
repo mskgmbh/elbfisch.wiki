@@ -27,19 +27,17 @@ Fig.1.1 configuration of the InputValue_1 and OutputValue_1 of the AIO
    and create a new directory _"application"_
 <pre><code>#mkdir application</code></pre>
 
-3) Download the tarball "ElbfischV2.1RevPi.tgz":https://github.com/mskgmbh/elbfisch/blob/gh-pages/downloads
+3) Download and build the "RevPi example application":https://github.com/mskgmbh/elbfisch.samples.revpi from Gihub. You have a brief description "here":https://github.com/mskgmbh/elbfisch/wiki/How-to-build--Elbfisch-V3.1-sample-applications-using-Maven on how to do the download and build and also how to install Elbfisch "here":https://github.com/mskgmbh/elbfisch/wiki/Elbfisch-V3x-Installation-guide.
 
-4) extract the tarball 
+4) after the build copy the follow directories to the <code>application</code< directory on your RevPi:
+** /cfg
+** /data
+** /lib
+** /log
+** /startApplication.sh
 
-<pre><code>/usr/local# tar -xzf ./ElbfischV2.1RevPi.tgz</code></pre>
-
- A directory named /usr/local/application should show up now with the following contents:
-
+You directory should then show up now with the following contents:
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RevPiAppDir.png!
-**Note:** The directory ./log should normally point to a ramdisk by a symbolic link. If you are not familiar with linux you can make a directory inside the application directory for the first step.
-
-<pre><code>/usr/local/application#mkdir ./log</code></pre>
-
 5) shortcircuit O_1 and I_1 of the DIO and OutputValue_1 and InputValue_1 (Out1+ to In1+, Out1- to In1-) of the AIO.
 
 !https://github.com/mskgmbh/elbfisch/blob/gh-pages/images/RevPi.jpg!
